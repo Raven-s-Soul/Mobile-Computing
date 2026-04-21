@@ -1,0 +1,3389 @@
+Elenco del percorso delle cartelle
+Numero di serie del volume: B2A9-8B38
+C:.
+|   .gitattributes
+|   .gitignore
+|   GameDev.uproject
+|   LICENSE
+|   README.md
+|   tree.txt
+|   
++---Config
+|       DefaultEditor.ini
+|       DefaultEngine.ini
+|       DefaultGame.ini
+|       DefaultGameplayTags.ini
+|       DefaultInput.ini
+|       
+\---Content
+    +---Audio
+    |   +---Foley
+    |   |   |   DABP_FoleyAudioBank.uasset
+    |   |   |   DefaultFoleyEventAudioBank.uasset
+    |   |   |   I_FoleyAudioBankInterface.uasset
+    |   |   |   
+    |   |   \---MetaSounds
+    |   |           MSS_FoleySound.uasset
+    |   |           MSS_FoleySound_Handplant.uasset
+    |   |           MSS_FoleySound_Jump.uasset
+    |   |           MSS_FoleySound_Land.uasset
+    |   |           MSS_FoleySound_Run.uasset
+    |   |           MSS_FoleySound_RunBackwards.uasset
+    |   |           MSS_FoleySound_RunStrafe.uasset
+    |   |           MSS_FoleySound_Scuff.uasset
+    |   |           MSS_FoleySound_ScuffPivot.uasset
+    |   |           MSS_FoleySound_ScuffWall.uasset
+    |   |           MSS_FoleySound_Tumble.uasset
+    |   |           MSS_FoleySound_Walk.uasset
+    |   |           MSS_FoleySound_WalkBackwards.uasset
+    |   |           
+    |   \---Mix
+    |       |   SM_Ambient.uasset
+    |       |   SM_Final.uasset
+    |       |   SM_Foley.uasset
+    |       |   SM_Reverb.uasset
+    |       |   
+    |       \---Effects
+    |               SMFX_Reverb_Default.uasset
+    |               
+    +---Blueprints
+    |   |   BPL_GMs.uasset
+    |   |   
+    |   +---AI
+    |   |   |   BB_Enemy.uasset
+    |   |   |   BTService_locatePlayer.uasset
+    |   |   |   BT_Enemy.uasset
+    |   |   |   IA_Enemy.uasset
+    |   |   |   
+    |   |   +---EQS
+    |   |   |       eqs_.uasset
+    |   |   |       EQS_context_attackTarget.uasset
+    |   |   |       EQS_TEST_PAWN.uasset
+    |   |   |       
+    |   |   +---State
+    |   |   |       IA_State.uasset
+    |   |   |       
+    |   |   \---Tasks
+    |   |           BTTask_attack.uasset
+    |   |           BTTask_ChasePlayer.uasset
+    |   |           BTTask_ClearFocus.uasset
+    |   |           BTTask_debug.uasset
+    |   |           BTTask_DefultAttack.uasset
+    |   |           BTTask_FocusAttack.uasset
+    |   |           BTTask_MoveArround.uasset
+    |   |           BTTask_RoamAround.uasset
+    |   |           
+    |   +---AnimModifiers
+    |   |       AM_BakePhaseCurveFromFootstepNotifies.uasset
+    |   |       AM_DistanceFromLedge.uasset
+    |   |       AM_FootSpeed_L.uasset
+    |   |       AM_FootSpeed_R.uasset
+    |   |       AM_MoveData_Speed.uasset
+    |   |       AM_OrientationWarpingAlpha.uasset
+    |   |       AM_RateWarpingAlpha.uasset
+    |   |       
+    |   +---AnimNotifies
+    |   |       BP_AnimNotify_FoleyEvent.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Handplant_L.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Handplant_R.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Jump.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Land.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Run_L.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Run_R.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Scuff_L.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Scuff_R.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Walk_L.uasset
+    |   |       BP_AnimNotify_FoleyEvent_Walk_R.uasset
+    |   |       BP_NotifyState_EarlyTransition.uasset
+    |   |       BP_NotifyState_MontageBlendOut.uasset
+    |   |       E_EarlyTransition_Condition.uasset
+    |   |       E_EarlyTransition_Destination.uasset
+    |   |       E_FoleyEventSide.uasset
+    |   |       E_TraversalBlendOutCondition.uasset
+    |   |       
+    |   +---Audio
+    |   |       MasterSoundMix.uasset
+    |   |       SC_Ambient.uasset
+    |   |       SC_Music.uasset
+    |   |       SC_VFX.uasset
+    |   |       
+    |   +---ChaosSystem
+    |   |       BP_Impact.uasset
+    |   |       BP_Weapon.uasset
+    |   |       
+    |   +---Collectables
+    |   |       APB_Chest.uasset
+    |   |       BP_Collectables.uasset
+    |   |       BP_Prayer.uasset
+    |   |       Montage_chest.uasset
+    |   |       
+    |   +---Data
+    |   |       BFL_DebugShapes.uasset
+    |   |       BPI_InteractionTransform.uasset
+    |   |       CharacterInputState.uasset
+    |   |       Curve_StrafeSpeedMap.uasset
+    |   |       E_AnalogStickBehavior.uasset
+    |   |       E_ExperimentalStateMachineState.uasset
+    |   |       E_Gait.uasset
+    |   |       E_MovementDirection.uasset
+    |   |       E_MovementDirectionBias.uasset
+    |   |       E_MovementMode.uasset
+    |   |       E_MovementState.uasset
+    |   |       E_Quality.uasset
+    |   |       E_RotationMode.uasset
+    |   |       E_Stance.uasset
+    |   |       E_TraversalActionType.uasset
+    |   |       S_BlendStackInputs.uasset
+    |   |       S_ChooserOutputs.uasset
+    |   |       S_MovementDirectionThresholds.uasset
+    |   |       S_TraversalCheckInputs.uasset
+    |   |       S_TraversalCheckResult.uasset
+    |   |       S_TraversalChooserInputs.uasset
+    |   |       S_TraversalChooserOutputs.uasset
+    |   |       
+    |   +---Gamemodes
+    |   |       GM_Main.uasset
+    |   |       GM_Menu.uasset
+    |   |       
+    |   +---GameplayCameraSystem
+    |   |       BPI_GameplayCamera.uasset
+    |   |       CameraAsset_SandboxCharacter.uasset
+    |   |       CameraDirector_SandboxCharacter.uasset
+    |   |       CameraRigPrefab_BasicThirdPersonBehavior.uasset
+    |   |       CameraRig_BaseDefaults.uasset
+    |   |       CameraRig_CollisionOffset.uasset
+    |   |       CameraRig_FirstPerson.uasset
+    |   |       E_CameraMode.uasset
+    |   |       E_CameraStyle.uasset
+    |   |       S_CharacterPropertiesForCamera.uasset
+    |   |       
+    |   +---Interfaces
+    |   |       BPI_CombatInterface.uasset
+    |   |       BPI_Interactable.uasset
+    |   |       BPI_Lights.uasset
+    |   |       BPI_Settings.uasset
+    |   |       MI_Interactable.uasset
+    |   |       M_Interactable.uasset
+    |   |       
+    |   +---MotionMatching
+    |   |   |   ABP_GenericRetarget.uasset
+    |   |   |   ABP_SandboxCharacter.uasset
+    |   |   |   CBP_SandboxCharacter.uasset
+    |   |   |   PreCMCTick.uasset
+    |   |   |   
+    |   |   \---EnemyCBP
+    |   |           CBP_Ghoul.uasset
+    |   |           CBP_Lich.uasset
+    |   |           CBP_Skeleton.uasset
+    |   |           
+    |   +---Niagara
+    |   |       NS_Feathers.uasset
+    |   |       
+    |   +---NPC
+    |   |   |   ABP_NPC_Elf.uasset
+    |   |   |   ABP_NPC_Ghoul.uasset
+    |   |   |   ABP_NPC_Lich.uasset
+    |   |   |   ABP_NPC_Skeleton.uasset
+    |   |   |   BP_LightNPC.uasset
+    |   |   |   BP_NPC.uasset
+    |   |   |   BP_NPC_Elf.uasset
+    |   |   |   BP_NPC_Ghoul.uasset
+    |   |   |   BP_NPC_Guide.uasset
+    |   |   |   BP_NPC_Lich.uasset
+    |   |   |   BP_NPC_Skeleton.uasset
+    |   |   |   
+    |   |   +---Enemy
+    |   |   |       BP_Ghoul_Custom.uasset
+    |   |   |       BP_Lich_Custom.uasset
+    |   |   |       BP_Skeleton_Custom.uasset
+    |   |   |       
+    |   |   \---Materials_NPC
+    |   |           MI_Elf.uasset
+    |   |           M_Elf.uasset
+    |   |           
+    |   +---PCG
+    |   |       BP_DebugPhysicMat.uasset
+    |   |       PCG_Landscape.uasset
+    |   |       
+    |   +---Player
+    |   |   |   Banking.uasset
+    |   |   |   BP_PlayerMenu.uasset
+    |   |   |   CBP_Elf.uasset
+    |   |   |   PCM_Custom.uasset
+    |   |   |   PC_Main.uasset
+    |   |   |   
+    |   |   \---Abilitys
+    |   |           Ability.uasset
+    |   |           BP_Ability.uasset
+    |   |           DT_Ability.uasset
+    |   |           Enum_Ability.uasset
+    |   |           Enum_AbilityAffinity.uasset
+    |   |           
+    |   +---PortalSystem
+    |   |       ABP_Mirror.uasset
+    |   |       BP_Mirror.uasset
+    |   |       BP_Portal.uasset
+    |   |       BP_Portal_Torii.uasset
+    |   |       M_Invisible.uasset
+    |   |       M_Portal.uasset
+    |   |       PortalMesh.uasset
+    |   |       
+    |   +---Savegame
+    |   |       BP_Savegame.uasset
+    |   |       
+    |   +---Sky
+    |   |       BP_Light.uasset
+    |   |       BP_SkyCycle.uasset
+    |   |       MI_SkySphere.uasset
+    |   |       MPC_isLight.uasset
+    |   |       M_Light.uasset
+    |   |       M_SkySphere.uasset
+    |   |       
+    |   \---Widget
+    |           WBP_Banking.uasset
+    |           WBP_BlessingView.uasset
+    |           WBP_BtnAbilityBuy.uasset
+    |           WBP_BtnAbilitySelect.uasset
+    |           WBP_Credits.uasset
+    |           WBP_Dialogs.uasset
+    |           WBP_Failed.uasset
+    |           WBP_FPS.uasset
+    |           WBP_MainMenu.uasset
+    |           WBP_Playing.uasset
+    |           WBP_Prayer.uasset
+    |           WBP_SelectAbility.uasset
+    |           WBP_Settings.uasset
+    |           WBP_ShowInteract.uasset
+    |           
+    +---Characters
+    |   +---Elf
+    |   |       IK_Elf.uasset
+    |   |       RTG_Elf.uasset
+    |   |       
+    |   +---Ghoul
+    |   |       ABP_Ghoul.uasset
+    |   |       Ghoul_Anim_Agr_Montage.uasset
+    |   |       Ghoul_Anim_Attack_Right_Montage.uasset
+    |   |       Ghoul_Anim_Death_Montage.uasset
+    |   |       Ghoul_Anim_Hit_Montage.uasset
+    |   |       IK_Ghoul.uasset
+    |   |       MovementBS_Ghoul.uasset
+    |   |       RTG_Ghoul.uasset
+    |   |       
+    |   +---Lich
+    |   |       ABP_Lich.uasset
+    |   |       IK_Lich.uasset
+    |   |       Lich_Anim_Attack_Left_Montage.uasset
+    |   |       Lich_Anim_Call_Montage.uasset
+    |   |       Lich_Anim_Death_Montage.uasset
+    |   |       Lich_Anim_Emergence_Montage.uasset
+    |   |       Lich_Anim_Hit_Montage.uasset
+    |   |       Lich_Anim_Spell_Montage.uasset
+    |   |       MovementBS_Lich.uasset
+    |   |       RTG_Lich.uasset
+    |   |       
+    |   +---Skeleton
+    |   |       ABP_Skeleton.uasset
+    |   |       IK_Skeleton.uasset
+    |   |       RTG_Skeleton.uasset
+    |   |       Skeleton_Anim_Attack_1_Montage.uasset
+    |   |       Skeleton_Anim_Death_Montage.uasset
+    |   |       Skeleton_Anim_Hit_Montage.uasset
+    |   |       
+    |   \---UEFN_Mannequin
+    |       +---Animations
+    |       |   +---ExperimentalStateMachineData
+    |       |   |       CHT_AnimationsForStateMachine.uasset
+    |       |   |       PSD_SM_Idles.uasset
+    |       |   |       PSD_SM_LocoLoops.uasset
+    |       |   |       PSD_SM_LocoTransitions.uasset
+    |       |   |       PSS_SM_Idles.uasset
+    |       |   |       PSS_SM_LocoLoops.uasset
+    |       |   |       PSS_SM_LocoTransitions.uasset
+    |       |   |       StrafeOffsetCurveContainer.uasset
+    |       |   |       
+    |       |   +---MotionMatchingData
+    |       |   |   |   CHT_PoseSearchDatabases.uasset
+    |       |   |   |   CHT_PoseSearchDatabases_Dense.uasset
+    |       |   |   |   CHT_PoseSearchDatabases_Sparse.uasset
+    |       |   |   |   
+    |       |   |   +---Channels
+    |       |   |   |       PSC_Traversal_Head.uasset
+    |       |   |   |       PSC_Traversal_Pos.uasset
+    |       |   |   |       
+    |       |   |   +---Databases
+    |       |   |   |   |   PSD_Traversal.uasset
+    |       |   |   |   |   
+    |       |   |   |   +---Dense
+    |       |   |   |   |       PSD_Dense_Crouch_Idles.uasset
+    |       |   |   |   |       PSD_Dense_Crouch_TurnInPlace.uasset
+    |       |   |   |   |       PSD_Dense_Crouch_Walk_Loops.uasset
+    |       |   |   |   |       PSD_Dense_Crouch_Walk_Pivots.uasset
+    |       |   |   |   |       PSD_Dense_Crouch_Walk_Starts.uasset
+    |       |   |   |   |       PSD_Dense_Crouch_Walk_Stops.uasset
+    |       |   |   |   |       PSD_Dense_Jumps.uasset
+    |       |   |   |   |       PSD_Dense_Jumps_Far.uasset
+    |       |   |   |   |       PSD_Dense_Jumps_FromTraversal.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Idles.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Idle_Lands_Heavy.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Idle_Lands_Light.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_FromTraversal.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_Lands_Heavy.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_Lands_Light.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_Loops.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_Pivots.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_SpinTransition.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_Starts.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Run_Stops.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Sprint_Lands_Heavy.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Sprint_Lands_Light.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Sprint_Loops.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Sprint_Pivots.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Sprint_Starts.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Sprint_Stops.uasset
+    |       |   |   |   |       PSD_Dense_Stand_TurnInPlace.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_FromTraversal.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_Lands_Heavy.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_Lands_Light.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_Loops.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_Pivots.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_SpinTransition.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_Starts.uasset
+    |       |   |   |   |       PSD_Dense_Stand_Walk_Stops.uasset
+    |       |   |   |   |       
+    |       |   |   |   \---Sparse
+    |       |   |   |           PSD_Sparse_Crouch_Walk_Loops.uasset
+    |       |   |   |           PSD_Sparse_Crouch_Walk_Pivots.uasset
+    |       |   |   |           PSD_Sparse_Crouch_Walk_Starts.uasset
+    |       |   |   |           PSD_Sparse_Crouch_Walk_Stops.uasset
+    |       |   |   |           PSD_Sparse_Stand_Run_Loops.uasset
+    |       |   |   |           PSD_Sparse_Stand_Run_Pivots.uasset
+    |       |   |   |           PSD_Sparse_Stand_Run_Starts.uasset
+    |       |   |   |           PSD_Sparse_Stand_Run_Stops.uasset
+    |       |   |   |           PSD_Sparse_Stand_Sprint_Loops.uasset
+    |       |   |   |           PSD_Sparse_Stand_Sprint_Pivots.uasset
+    |       |   |   |           PSD_Sparse_Stand_Sprint_Starts.uasset
+    |       |   |   |           PSD_Sparse_Stand_Sprint_Stops.uasset
+    |       |   |   |           PSD_Sparse_Stand_Walk_Loops.uasset
+    |       |   |   |           PSD_Sparse_Stand_Walk_Pivots.uasset
+    |       |   |   |           PSD_Sparse_Stand_Walk_Starts.uasset
+    |       |   |   |           PSD_Sparse_Stand_Walk_Stops.uasset
+    |       |   |   |           
+    |       |   |   +---Normalization_Sets
+    |       |   |   |       PSN_Dense_All.uasset
+    |       |   |   |       PSN_Sparse_All.uasset
+    |       |   |   |       
+    |       |   |   \---Schemas
+    |       |   |           PSS_Default.uasset
+    |       |   |           PSS_Idle.uasset
+    |       |   |           PSS_Jump.uasset
+    |       |   |           PSS_Stop.uasset
+    |       |   |           PSS_Traversal.uasset
+    |       |   |           
+    |       |   \---Traversal
+    |       |       |   CHT_TraversalAnims.uasset
+    |       |       |   
+    |       |       +---Catch
+    |       |       |   +---Cliff
+    |       |       |   |       AM_M_Neutral_Traversal_Catch_Cliff_high_standF.uasset
+    |       |       |   |       
+    |       |       |   +---Hurdle
+    |       |       |   |       AM_M_Neutral_Traversal_Catch_Hurdle_high_stand.uasset
+    |       |       |   |       AM_M_Neutral_Traversal_Catch_Hurdle_low_stand.uasset
+    |       |       |   |       AM_M_Neutral_Traversal_Catch_Hurdle_med_stand.uasset
+    |       |       |   |       
+    |       |       |   +---Mantle
+    |       |       |   |       AM_M_Neutral_Traversal_Catch_Mantle_low_stand.uasset
+    |       |       |   |       AM_M_Neutral_Traversal_Catch_Mantle_med_stand.uasset
+    |       |       |   |       
+    |       |       |   \---Vault
+    |       |       |           AM_M_Neutral_Traversal_Catch_Vault_high.uasset
+    |       |       |           AM_M_Neutral_Traversal_Catch_Vault_low.uasset
+    |       |       |           AM_M_Neutral_Traversal_Catch_Vault_med.uasset
+    |       |       |           
+    |       |       +---Climb
+    |       |       |       AM_M_Neutral_Traversal_Climb_Start_2_5_run_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Climb_Start_2_5_run_F_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Climb_Start_2_5_stand_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Climb_Start_2_5_stand_F_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Climb_Start_2_5_walk_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Climb_Start_2_5_walk_F_Rfoot.uasset
+    |       |       |       
+    |       |       +---Hurdle
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_run_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_run_F_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_run_F_V2_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_run_F_V2_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_stand_F_V2_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_stand_F_V2_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_walk_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_walk_F_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_walk_F_V2_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Hurdle_1_0_walk_F_V2_Rfoot.uasset
+    |       |       |       
+    |       |       +---Mantle
+    |       |       |       AM_M_Neutral_Traversal_Mantle_1_0_run_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Mantle_1_0_run_F_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Mantle_1_0_stand_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Mantle_1_0_stand_F_Rfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Mantle_1_0_walk_F_Lfoot.uasset
+    |       |       |       AM_M_Neutral_Traversal_Mantle_1_0_walk_F_Rfoot.uasset
+    |       |       |       
+    |       |       \---Vault
+    |       |               AM_M_Neutral_Traversal_Vault_1_0_run_F_Lfoot.uasset
+    |       |               AM_M_Neutral_Traversal_Vault_1_0_stand_F_Lfoot.uasset
+    |       |               AM_M_Neutral_Traversal_Vault_1_0_walk_F_Rfoot.uasset
+    |       |               
+    |       +---Materials
+    |       |       MF_CustomColorMask.uasset
+    |       |       MI_UEFN_Mannequin_Blue.uasset
+    |       |       M_UEFN_Mannequin.uasset
+    |       |       M_UEFN_Mannequin_Masked.uasset
+    |       |       
+    |       +---Meshes
+    |       |       SKM_UEFN_Mannequin.uasset
+    |       |       SK_UEFN_Mannequin.uasset
+    |       |       
+    |       \---Rigs
+    |               ABP_UEFN_Mannequin_PostProcess.uasset
+    |               IK_UEFN_Mannequin.uasset
+    |               MDT_UEFN_Mannequin.uasset
+    |               PA_UEFN_Mannequin.uasset
+    |               
+    +---ElfArden
+    |   +---Animations
+    |   |       AS_dead.uasset
+    |   |       AS_idle.uasset
+    |   |       
+    |   +---BaseMesh
+    |   |       PHYS_ElfArden.uasset
+    |   |       SKEL_ElfArden.uasset
+    |   |       SK_ElfArden.uasset
+    |   |       SK_ShadowElfArden.uasset
+    |   |       
+    |   +---Material
+    |   |   +---ElfArden
+    |   |   |       M_ElfArden_Body.uasset
+    |   |   |       M_ElfArden_Cloth.uasset
+    |   |   |       M_ElfArden_Eye.uasset
+    |   |   |       
+    |   |   +---Instance
+    |   |   |   +---ElfArden
+    |   |   |   |       MI_ElfArden_Body.uasset
+    |   |   |   |       MI_ElfArden_Cloth.uasset
+    |   |   |   |       MI_ElfArden_Eye.uasset
+    |   |   |   |       
+    |   |   |   \---Sword
+    |   |   |           MI_ElfArden_Axe.uasset
+    |   |   |           
+    |   |   \---Sword
+    |   |           M_ElfArden_Sword.uasset
+    |   |           
+    |   \---Textures
+    |       +---ElfArden
+    |       |       T_ElfArden_Body_SkinAll_AO.uasset
+    |       |       T_ElfArden_Body_SkinAll_BaseColor.uasset
+    |       |       T_ElfArden_Body_SkinAll_Metallic.uasset
+    |       |       T_ElfArden_Body_SkinAll_Normal.uasset
+    |       |       T_ElfArden_Body_SkinAll_Roughness.uasset
+    |       |       T_ElfArden_Body_SkinAll_Thickness.uasset
+    |       |       T_ElfArden_Cloth_SkinAll_BaseColor.uasset
+    |       |       T_ElfArden_Cloth_SkinAll_Metallic.uasset
+    |       |       T_ElfArden_Cloth_SkinAll_Normal.uasset
+    |       |       T_ElfArden_Cloth_SkinAll_Roughness.uasset
+    |       |       T_ElfArden_Cloth_SkinAll_Thickness.uasset
+    |       |       
+    |       \---Sword
+    |               T_ElfArden_Sword_SkinAll_AO.uasset
+    |               T_ElfArden_Sword_SkinAll_BaseColor.uasset
+    |               T_ElfArden_Sword_SkinAll_Metallic.uasset
+    |               T_ElfArden_Sword_SkinAll_Normal.uasset
+    |               T_ElfArden_Sword_SkinAll_Roughness.uasset
+    |               
+    +---Environment
+    |   +---LevelPrototyping
+    |   |   |   LevelBlock.uasset
+    |   |   |   LevelBlock_Traversable.uasset
+    |   |   |   
+    |   |   +---Data
+    |   |   |       S_GridMaterialParams.uasset
+    |   |   |       S_LevelStyle.uasset
+    |   |   |       
+    |   |   +---Materials
+    |   |   |       MF_ObjectAlignedTexture.uasset
+    |   |   |       M_Grid.uasset
+    |   |   |       
+    |   |   \---Meshes
+    |   |           SM_Cube.uasset
+    |   |           
+    |   \---MotionObjects
+    |       |   BP_Wall1.uasset
+    |       |   BP_Wall2.uasset
+    |       |   BP_Wall3.uasset
+    |       |   BP_Wall4.uasset
+    |       |   
+    |       \---Source
+    |               BP_StoneWallTraversable.uasset
+    |               BP_WallsBuilder.uasset
+    |               
+    +---Fab
+    |   \---Torii_Gate_-_3D_Model
+    |           Torii_Gate.uasset
+    |           torii_gate_3d_model.uasset
+    |           torii_gate_3d_model_texture_0.uasset
+    |           torii_gate_3d_model_texture_0_Mat.uasset
+    |           torii_gate_3d_model_texture_0_nonVT.uasset
+    |           torii_gate_3d_model_texture_0_nonVT_Mat.uasset
+    |           torii_gate_3d_model_texture_1.uasset
+    |           torii_gate_3d_model_texture_1_Mat.uasset
+    |           torii_gate_3d_model_texture_1_nonVT.uasset
+    |           torii_gate_3d_model_texture_1_nonVT_Mat.uasset
+    |           torii_gate_3d_model_texture_2.uasset
+    |           torii_gate_3d_model_texture_2_Mat.uasset
+    |           torii_gate_3d_model_texture_2_nonVT.uasset
+    |           torii_gate_3d_model_texture_2_nonVT_Mat.uasset
+    |           
+    +---Input
+    |       IA_Ability.uasset
+    |       IA_Aim.uasset
+    |       IA_Crouch.uasset
+    |       IA_Interact.uasset
+    |       IA_Jump.uasset
+    |       IA_Look.uasset
+    |       IA_Look_Gamepad.uasset
+    |       IA_Move.uasset
+    |       IA_Move_WorldSpace.uasset
+    |       IA_SelectAbility.uasset
+    |       IA_ShowCurrency.uasset
+    |       IA_Sprint.uasset
+    |       IA_Strafe.uasset
+    |       IA_Traverse.uasset
+    |       IA_Walk.uasset
+    |       IMC_Main.uasset
+    |       
+    +---levels
+    |   |   devroom.umap
+    |   |   Isola1.umap
+    |   |   Isola2.umap
+    |   |   Isola3.umap
+    |   |   IsoleUnite.umap
+    |   |   Main.umap
+    |   |   MainMenu_PiattaformaPillar.umap
+    |   |   Main_HLODLayer_Instanced.uasset
+    |   |   Main_HLODLayer_Merged.uasset
+    |   |   PiattaformaPillar_HLOD0_Instancing.uasset
+    |   |   
+    |   \---TestLandscape_sharedassets
+    |           AutoMaterial_LayerInfo.uasset
+    |           Grass_LayerInfo.uasset
+    |           Rock_LayerInfo.uasset
+    |           Sand_LayerInfo.uasset
+    |           
+    +---Materials
+    |   |   MI_LightNPC.uasset
+    |   |   M_black.uasset
+    |   |   M_CameraOcclusion.uasset
+    |   |   M_feathers0.uasset
+    |   |   M_feathers1.uasset
+    |   |   M_feathers2.uasset
+    |   |   M_feathersMaster.uasset
+    |   |   M_feathers_UI0.uasset
+    |   |   M_feathers_UI1.uasset
+    |   |   M_feathers_UI2.uasset
+    |   |   M_feathers_UIMaster.uasset
+    |   |   M_LightNPC.uasset
+    |   |   
+    |   \---TestLandscape
+    |           MI_LandsacpeBlend.uasset
+    |           M_LandsacpeBlend.uasset
+    |           PM_Grass.uasset
+    |           PM_Rock.uasset
+    |           PM_Sand.uasset
+    |           
+    +---Megascans
+    |   \---3D_Assets
+    |       \---Modular_Stone_Wall_welhfhldw
+    |               MI_Modular_Stone_Wall_welhfhldw_2K.uasset
+    |               S_Modular_Stone_Wall_welhfhldw_lod3_Var1.uasset
+    |               S_Modular_Stone_Wall_welhfhldw_lod3_Var2.uasset
+    |               S_Modular_Stone_Wall_welhfhldw_lod3_Var3.uasset
+    |               T_ModularStoneWall_welhfhldw_2K_DpR.uasset
+    |               T_Modular_Stone_Wall_welhfhldw_2K_D.uasset
+    |               T_Modular_Stone_Wall_welhfhldw_2K_N.uasset
+    |               
+    +---Misc
+    |       AnimCurveCompressionSettings.uasset
+    |       
+    +---MSPresets
+    |   +---MSTextures
+    |   |       Black.uasset
+    |   |       BlackPlaceholder.uasset
+    |   |       BlackPlaceholder_Color.uasset
+    |   |       FlatNormal.uasset
+    |   |       Placeholder.uasset
+    |   |       Placeholder_Normal.uasset
+    |   |       White.uasset
+    |   |       WhitePlaceholder.uasset
+    |   |       
+    |   +---MSVTTextures
+    |   |       BlackPlaceholder.uasset
+    |   |       DefaultDiffuse.uasset
+    |   |       Placeholder_Normal.uasset
+    |   |       WhitePlaceholder.uasset
+    |   |       
+    |   +---M_MS_Billboard_Material
+    |   |       M_MS_Billboard_Material.uasset
+    |   |       
+    |   +---M_MS_Decal_Material
+    |   |       MF_QuixelDecalPOM.uasset
+    |   |       M_MS_Decal_Material.uasset
+    |   |       
+    |   +---M_MS_Decal_Material_VT
+    |   |       MF_QuixelDecalPOM.uasset
+    |   |       M_MS_Decal_Material_VT.uasset
+    |   |       
+    |   +---M_MS_Default_Fuzz_Material
+    |   |   |   M_MS_Default_Fuzz_Material.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_Fuzz.uasset
+    |   |           MF_Tiling.uasset
+    |   |           
+    |   +---M_MS_Default_Fuzz_Material_VT
+    |   |   |   M_MS_Default_Fuzz_Material_VT.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_Fuzz.uasset
+    |   |           MF_Tiling.uasset
+    |   |           
+    |   +---M_MS_Default_Material
+    |   |   |   M_MS_Default_Material.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_DetailNormalTiling.uasset
+    |   |           MF_Displacement.uasset
+    |   |           MF_Fuzz.uasset
+    |   |           MF_MapAdjustments.uasset
+    |   |           MF_ObjAdjustments.uasset
+    |   |           MF_Tiling.uasset
+    |   |           MF_Transmission.uasset
+    |   |           
+    |   +---M_MS_Default_Material_VT
+    |   |   |   M_MS_Default_Material_VT.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_DetailNormalTiling.uasset
+    |   |           MF_Displacement.uasset
+    |   |           MF_Fuzz.uasset
+    |   |           MF_MapAdjustments.uasset
+    |   |           MF_ObjAdjustments.uasset
+    |   |           MF_Tiling.uasset
+    |   |           MF_Transmission.uasset
+    |   |           
+    |   +---M_MS_Default_Transmission_Material
+    |   |   |   M_MS_Default_Transmission_Material.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_SSSObjAdjustments.uasset
+    |   |           
+    |   +---M_MS_Default_Transmission_Material_VT
+    |   |   |   M_MS_Default_Transmission_Material_VT.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_SSSObjAdjustments.uasset
+    |   |           
+    |   +---M_MS_Foliage_Material
+    |   |   |   MF_Translucency.uasset
+    |   |   |   M_MS_Foliage_Material.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_Translucency.uasset
+    |   |           
+    |   +---M_MS_Glass_Material
+    |   |   |   MI_MS_Glass_Material_Inst.uasset
+    |   |   |   M_MS_Glass_Material.uasset
+    |   |   |   
+    |   |   +---Functions
+    |   |   |       MF_FrameBlend.uasset
+    |   |   |       MF_FrameTextures.uasset
+    |   |   |       MF_Imperfection.uasset
+    |   |   |       MF_Refraction.uasset
+    |   |   |       MF_TranslucencyEmission.uasset
+    |   |   |       MF_TranslucencyMetallic.uasset
+    |   |   |       MF_WindowImperfection.uasset
+    |   |   |       MF_WindowNormalStrength.uasset
+    |   |   |       
+    |   |   \---Textures
+    |   |           Black.uasset
+    |   |           FlatNormal.uasset
+    |   |           White.uasset
+    |   |           
+    |   +---M_MS_ImperfectionDecal_Material
+    |   |       M_MS_ImperfectionDecal_Material.uasset
+    |   |       
+    |   +---M_MS_ImperfectionDecal_Material_VT
+    |   |       M_MS_ImperfectionDecal_Material_VT.uasset
+    |   |       
+    |   +---M_MS_Imperfection_Material
+    |   |       M_MS_Imperfection_Material.uasset
+    |   |       M_MS_Imperfection_Material_Var.uasset
+    |   |       
+    |   +---M_MS_Imperfection_Material_Var
+    |   |       M_MS_Imperfection_Material_Var.uasset
+    |   |       
+    |   +---M_MS_Imperfection_Material_VT
+    |   |       M_MS_Imperfection_Material_Var_VT.uasset
+    |   |       M_MS_Imperfection_Material_VT.uasset
+    |   |       
+    |   +---M_MS_SurfaceBlend_Material
+    |   |   |   M_MS_SurfaceBlend_Material.uasset
+    |   |   |   
+    |   |   \---LayerFunctions
+    |   |       |   MF_BlendScatter.uasset
+    |   |       |   MF_Displacement.uasset
+    |   |       |   MF_DisplacementBlend.uasset
+    |   |       |   MF_MaterialBlend.uasset
+    |   |       |   MF_NormalCorrection.uasset
+    |   |       |   MF_ScatterLayer.uasset
+    |   |       |   
+    |   |       +---Base
+    |   |       |       MF_BaseLayerAdjustments.uasset
+    |   |       |       MF_BaseLayerTessellation.uasset
+    |   |       |       MF_BaseLayerTextures.uasset
+    |   |       |       
+    |   |       +---Middle
+    |   |       |       MF_MiddleLayerAdjustments.uasset
+    |   |       |       MF_MiddleLayerTessellation.uasset
+    |   |       |       MF_MiddleLayerTextures.uasset
+    |   |       |       
+    |   |       +---Puddle
+    |   |       |       MF_PuddleLayer.uasset
+    |   |       |       
+    |   |       \---Top
+    |   |               MF_TopLayerAdjustments.uasset
+    |   |               MF_TopLayerTessellation.uasset
+    |   |               MF_TopLayerTextures.uasset
+    |   |               
+    |   +---M_MS_Surface_Material
+    |   |   |   M_MS_Surface_Material.uasset
+    |   |   |   
+    |   |   \---Functions
+    |   |           MF_Displacement.uasset
+    |   |           MF_MapAdjustments.uasset
+    |   |           MF_ObjAdjustments.uasset
+    |   |           MF_Tiling.uasset
+    |   |           MF_Transmission.uasset
+    |   |           
+    |   \---M_MS_Surface_Material_VT
+    |       |   M_MS_Surface_Material_VT.uasset
+    |       |   
+    |       \---Functions
+    |               MF_Displacement.uasset
+    |               MF_MapAdjustments.uasset
+    |               MF_ObjAdjustments.uasset
+    |               MF_Tiling.uasset
+    |               MF_Transmission.uasset
+    |               
+    +---StylizedEnvironment
+    |   +---Animations
+    |   |       ChestAnimated_Anim_ChestTop_Final_ChestClose.uasset
+    |   |       ChestAnimated_Anim_ChestTop_Final_ChestOpen.uasset
+    |   |       GateAnimated_Anim_Gate_GateClose.uasset
+    |   |       GateAnimated_Anim_Gate_GateOpen.uasset
+    |   |       
+    |   +---Blueprints
+    |   |       ChestActor_Interface.uasset
+    |   |       ChestActor_Trigger.uasset
+    |   |       GateActor_Interface.uasset
+    |   |       GateActor_Trigger.uasset
+    |   |       InteractInterface.uasset
+    |   |       InteractPromtWidget.uasset
+    |   |       LeafsWind.uasset
+    |   |       
+    |   +---Demo
+    |   |   |   AssetShowcase.umap
+    |   |   |   AssetShowcase_BuiltData.uasset
+    |   |   |   DemoLevel.umap
+    |   |   |   DemoLevel_BuiltData.uasset
+    |   |   |   
+    |   |   +---Characters
+    |   |   |   \---Mannequins
+    |   |   |       +---Animations
+    |   |   |       |   |   ABP_Manny.uasset
+    |   |   |       |   |   ABP_Quinn.uasset
+    |   |   |       |   |   
+    |   |   |       |   +---Manny
+    |   |   |       |   |       BS_MM_WalkRun.uasset
+    |   |   |       |   |       MM_Fall_Loop.uasset
+    |   |   |       |   |       MM_Idle.uasset
+    |   |   |       |   |       MM_Jump.uasset
+    |   |   |       |   |       MM_Land.uasset
+    |   |   |       |   |       MM_Run_Fwd.uasset
+    |   |   |       |   |       MM_Walk_Fwd.uasset
+    |   |   |       |   |       MM_Walk_InPlace.uasset
+    |   |   |       |   |       
+    |   |   |       |   \---Quinn
+    |   |   |       |           BS_MF_Unarmed_WalkRun.uasset
+    |   |   |       |           MF_Idle.uasset
+    |   |   |       |           MF_Run_Fwd.uasset
+    |   |   |       |           MF_Walk_Fwd.uasset
+    |   |   |       |           
+    |   |   |       +---Materials
+    |   |   |       |   |   M_Mannequin.uasset
+    |   |   |       |   |   
+    |   |   |       |   +---Functions
+    |   |   |       |   |       CA_Mannequin.uasset
+    |   |   |       |   |       ChromaticCurve.uasset
+    |   |   |       |   |       MF_Diffraction.uasset
+    |   |   |       |   |       MF_logo3layers.uasset
+    |   |   |       |   |       ML_BaseColorFallOff.uasset
+    |   |   |       |   |       
+    |   |   |       |   \---Instances
+    |   |   |       |       +---Manny
+    |   |   |       |       |       MI_Manny_01.uasset
+    |   |   |       |       |       MI_Manny_02.uasset
+    |   |   |       |       |       
+    |   |   |       |       \---Quinn
+    |   |   |       |               MI_Quinn_01.uasset
+    |   |   |       |               MI_Quinn_02.uasset
+    |   |   |       |               
+    |   |   |       +---Meshes
+    |   |   |       |       Mannequin_LODSettings.uasset
+    |   |   |       |       SKM_Manny.uasset
+    |   |   |       |       SKM_Manny_Simple.uasset
+    |   |   |       |       SKM_Quinn.uasset
+    |   |   |       |       SKM_Quinn_Simple.uasset
+    |   |   |       |       SK_Mannequin.uasset
+    |   |   |       |       
+    |   |   |       +---Rigs
+    |   |   |       |   |   ABP_Manny_PostProcess.uasset
+    |   |   |       |   |   ABP_Quinn_PostProcess.uasset
+    |   |   |       |   |   CR_Mannequin_BasicFootIK.uasset
+    |   |   |       |   |   CR_Mannequin_Body.uasset
+    |   |   |       |   |   CR_Mannequin_Procedural.uasset
+    |   |   |       |   |   IK_Mannequin.uasset
+    |   |   |       |   |   PA_Mannequin.uasset
+    |   |   |       |   |   RTG_Mannequin.uasset
+    |   |   |       |   |   
+    |   |   |       |   \---Poses
+    |   |   |       |       +---Manny
+    |   |   |       |       |       Manny_calf_l_anim.uasset
+    |   |   |       |       |       Manny_calf_l_pose.uasset
+    |   |   |       |       |       Manny_calf_r_anim.uasset
+    |   |   |       |       |       Manny_calf_r_pose.uasset
+    |   |   |       |       |       Manny_clavicle_l_anim.uasset
+    |   |   |       |       |       Manny_clavicle_l_pose.uasset
+    |   |   |       |       |       Manny_clavicle_r_anim.uasset
+    |   |   |       |       |       Manny_clavicle_r_pose.uasset
+    |   |   |       |       |       Manny_foot_l_anim.uasset
+    |   |   |       |       |       Manny_foot_l_pose.uasset
+    |   |   |       |       |       Manny_foot_r_anim.uasset
+    |   |   |       |       |       Manny_foot_r_pose.uasset
+    |   |   |       |       |       Manny_hand_l_anim.uasset
+    |   |   |       |       |       Manny_hand_l_pose.uasset
+    |   |   |       |       |       Manny_hand_r_anim.uasset
+    |   |   |       |       |       Manny_hand_r_pose.uasset
+    |   |   |       |       |       Manny_lowerarm_l_anim.uasset
+    |   |   |       |       |       Manny_lowerarm_l_pose.uasset
+    |   |   |       |       |       Manny_lowerarm_r_anim.uasset
+    |   |   |       |       |       Manny_lowerarm_r_pose.uasset
+    |   |   |       |       |       Manny_thigh_l_anim.uasset
+    |   |   |       |       |       Manny_thigh_l_pose.uasset
+    |   |   |       |       |       Manny_thigh_r_anim.uasset
+    |   |   |       |       |       Manny_thigh_r_pose.uasset
+    |   |   |       |       |       Manny_upperarm_l_anim.uasset
+    |   |   |       |       |       Manny_upperarm_l_pose.uasset
+    |   |   |       |       |       Manny_upperarm_r_anim.uasset
+    |   |   |       |       |       Manny_upperarm_r_pose.uasset
+    |   |   |       |       |       
+    |   |   |       |       \---Quinn
+    |   |   |       |               Quinn_calf_l_anim.uasset
+    |   |   |       |               Quinn_calf_l_pose.uasset
+    |   |   |       |               Quinn_calf_r_anim.uasset
+    |   |   |       |               Quinn_calf_r_pose.uasset
+    |   |   |       |               Quinn_clavicle_l_anim.uasset
+    |   |   |       |               Quinn_clavicle_l_pose.uasset
+    |   |   |       |               Quinn_clavicle_r_anim.uasset
+    |   |   |       |               Quinn_clavicle_r_pose.uasset
+    |   |   |       |               Quinn_foot_l_anim.uasset
+    |   |   |       |               Quinn_foot_l_pose.uasset
+    |   |   |       |               Quinn_foot_r_anim.uasset
+    |   |   |       |               Quinn_foot_r_pose.uasset
+    |   |   |       |               Quinn_hand_l_anim.uasset
+    |   |   |       |               Quinn_hand_l_pose.uasset
+    |   |   |       |               Quinn_hand_r_anim.uasset
+    |   |   |       |               Quinn_hand_r_pose.uasset
+    |   |   |       |               Quinn_lowerarm_l_anim.uasset
+    |   |   |       |               Quinn_lowerarm_l_pose.uasset
+    |   |   |       |               Quinn_lowerarm_r_anim.uasset
+    |   |   |       |               Quinn_lowerarm_r_pose.uasset
+    |   |   |       |               Quinn_thigh_l_anim.uasset
+    |   |   |       |               Quinn_thigh_l_pose.uasset
+    |   |   |       |               Quinn_thigh_r_anim.uasset
+    |   |   |       |               Quinn_thigh_r_pose.uasset
+    |   |   |       |               Quinn_upperarm_l_anim.uasset
+    |   |   |       |               Quinn_upperarm_l_pose.uasset
+    |   |   |       |               Quinn_upperarm_r_anim.uasset
+    |   |   |       |               Quinn_upperarm_r_pose.uasset
+    |   |   |       |               
+    |   |   |       \---Textures
+    |   |   |           +---Manny
+    |   |   |           |       T_Manny_01_ASAOPMASK_MSK.uasset
+    |   |   |           |       T_Manny_01_BN.uasset
+    |   |   |           |       T_Manny_01_CCRCCPlastic_MSK.uasset
+    |   |   |           |       T_Manny_01_D.uasset
+    |   |   |           |       T_Manny_01_MSR_MSK.uasset
+    |   |   |           |       T_Manny_01_N.uasset
+    |   |   |           |       T_Manny_01_Tan.uasset
+    |   |   |           |       T_Manny_02_ASAOPMASK_MSK.uasset
+    |   |   |           |       T_Manny_02_BN.uasset
+    |   |   |           |       T_Manny_02_CCRCCPlastic_MSK.uasset
+    |   |   |           |       T_Manny_02_D.uasset
+    |   |   |           |       T_Manny_02_MSR_MSK.uasset
+    |   |   |           |       T_Manny_02_N.uasset
+    |   |   |           |       T_Manny_02_Tan.uasset
+    |   |   |           |       
+    |   |   |           +---Quinn
+    |   |   |           |       T_Quinn_01ID_BN.uasset
+    |   |   |           |       T_Quinn_01ID_D.uasset
+    |   |   |           |       T_Quinn_01ID_MSR_MSK.uasset
+    |   |   |           |       T_Quinn_01ID_N.uasset
+    |   |   |           |       T_Quinn_01ID_Tan.uasset
+    |   |   |           |       T_Quinn_01_ASAOMASK_MSK.uasset
+    |   |   |           |       T_Quinn_01_CCRCCPlastic_MSK.uasset
+    |   |   |           |       T_Quinn_02ID_BN.uasset
+    |   |   |           |       T_Quinn_02ID_D.uasset
+    |   |   |           |       T_Quinn_02ID_MSR_MSK.uasset
+    |   |   |           |       T_Quinn_02ID_N.uasset
+    |   |   |           |       T_Quinn_02ID_Tan.uasset
+    |   |   |           |       T_Quinn_02_ASAOMASK_MSK.uasset
+    |   |   |           |       T_Quinn_02_CCRCCPlastic_MSK.uasset
+    |   |   |           |       
+    |   |   |           \---Shared
+    |   |   |                   T_UE_Logo_M.uasset
+    |   |   |                   
+    |   |   +---Geometry
+    |   |   |   \---Meshes
+    |   |   |           CubeMaterial.uasset
+    |   |   |           TemplateFloor.uasset
+    |   |   |           
+    |   |   \---ThirdPerson
+    |   |       \---Blueprints
+    |   |               BP_ThirdPersonCharacter.uasset
+    |   |               BP_ThirdPersonGameMode.uasset
+    |   |               
+    |   +---Foliage
+    |   |       StylizedGrassSmall_FoliageType.uasset
+    |   |       StylizedGrass_FoliageType.uasset
+    |   |       
+    |   +---LandscapeLayer
+    |   |       Dirt_LayerInfo.uasset
+    |   |       Rock_LayerInfo.uasset
+    |   |       Sand_LayerInfo.uasset
+    |   |       Woodland_LayerInfo.uasset
+    |   |       
+    |   +---Materials
+    |   |       Barrel_Low_Bake1_baked.uasset
+    |   |       Box_Low_Bake1_baked_001.uasset
+    |   |       BranchMatInstance.uasset
+    |   |       Branch_Bake1_baked.uasset
+    |   |       BridgeBaked_Bake1.uasset
+    |   |       Bush1_Bake1_baked_001.uasset
+    |   |       Bush2_Bake2_baked.uasset
+    |   |       Bush3_Bake3_baked.uasset
+    |   |       BushMatInstance.uasset
+    |   |       BushPlane_Bake1_baked_001.uasset
+    |   |       Campfire_Bake1_baked.uasset
+    |   |       ChestBottom_Bake1.uasset
+    |   |       ChestTop_Final_Bake1.uasset
+    |   |       Coin_Bake1_baked.uasset
+    |   |       Cup_Bake1_baked.uasset
+    |   |       Fence_Var1_1_Bake1.uasset
+    |   |       Fence_Var1_2_Bake1.uasset
+    |   |       Fence_Var2_1_Bake1.uasset
+    |   |       Fence_Var2_2_Bake1.uasset
+    |   |       Fence_Var3_1_Bake1.uasset
+    |   |       Fence_Var3_2_Bake1.uasset
+    |   |       GateBaked_Bake1.uasset
+    |   |       GrassMaterial.uasset
+    |   |       GrassMaterialInstance.uasset
+    |   |       GrassMaterialInstanceSmall.uasset
+    |   |       Jewel_Bake1_baked.uasset
+    |   |       LandscapeMapInst.uasset
+    |   |       LandscapeMat.uasset
+    |   |       LargeRock1_Bake1_baked.uasset
+    |   |       LargeRock2_Bake1_baked.uasset
+    |   |       Leaf1_Bake1_baked_001.uasset
+    |   |       LeafMatInstance.uasset
+    |   |       Logpile_Bake1_baked.uasset
+    |   |       Plank1_Bake1_baked_001.uasset
+    |   |       Plank2_Bake1_baked_004.uasset
+    |   |       Pole1_Bake1_baked_006.uasset
+    |   |       Pole2_Bake1_baked_002.uasset
+    |   |       RockMaterial.uasset
+    |   |       RockMatInst.uasset
+    |   |       SingleLog1_Bake1_baked.uasset
+    |   |       SingleLog2_Bake1_baked.uasset
+    |   |       SingleLog3_Bake1_baked.uasset
+    |   |       SingleRock1_Bake1_baked.uasset
+    |   |       SingleRock2_Bake1_baked.uasset
+    |   |       SingleRock3_Bake1_baked.uasset
+    |   |       SingleRockSmall1_Bake1_baked.uasset
+    |   |       SingleRockSmall2_Bake1_baked.uasset
+    |   |       SingleRockSmall3_Bake1_baked.uasset
+    |   |       Staircase_Bake1_004.uasset
+    |   |       Stone1_Bake1_baked.uasset
+    |   |       Stone2_Bake1_baked.uasset
+    |   |       Stone3_Bake1_baked.uasset
+    |   |       StoneWallBent_1_Bake1_baked.uasset
+    |   |       StoneWallBent_2_Bake1_baked.uasset
+    |   |       StoneWallStraight_1_Bake1_baked.uasset
+    |   |       StoneWallStraight_2_Bake1_baked.uasset
+    |   |       Tree1_Bake1_baked.uasset
+    |   |       Tree2_Bake1_baked.uasset
+    |   |       Tree3_Bake1_baked_001.uasset
+    |   |       WindProperties.uasset
+    |   |       Winebarrel_Low_Bake1_baked.uasset
+    |   |       WoodLog_Bake1_baked.uasset
+    |   |       WoodPhysics.uasset
+    |   |       _CaseLow_Bake1_baked.uasset
+    |   |       
+    |   +---Meshes
+    |   |   |   BarrelTris.uasset
+    |   |   |   BridgeCol.uasset
+    |   |   |   Bush1.uasset
+    |   |   |   Bush2.uasset
+    |   |   |   Bush3.uasset
+    |   |   |   Campfire.uasset
+    |   |   |   CaseTris.uasset
+    |   |   |   ChestAnimated.uasset
+    |   |   |   ChestAnimated_Physics.uasset
+    |   |   |   ChestAnimated_Skeleton.uasset
+    |   |   |   Chest_Static.uasset
+    |   |   |   Coin.uasset
+    |   |   |   CrateLargeTris_Box_Tris.uasset
+    |   |   |   Cup.uasset
+    |   |   |   Fence_Var1_1.uasset
+    |   |   |   Fence_Var1_2.uasset
+    |   |   |   Fence_Var2_1.uasset
+    |   |   |   Fence_Var2_2.uasset
+    |   |   |   Fence_Var3_1.uasset
+    |   |   |   Fence_Var3_2.uasset
+    |   |   |   GateAnimated.uasset
+    |   |   |   GateAnimated_Physics.uasset
+    |   |   |   GateAnimated_Skeleton.uasset
+    |   |   |   Jewel.uasset
+    |   |   |   LargeRock1.uasset
+    |   |   |   LargeRock2.uasset
+    |   |   |   LeafBent.uasset
+    |   |   |   Log1.uasset
+    |   |   |   Log2.uasset
+    |   |   |   Log3.uasset
+    |   |   |   Logpile.uasset
+    |   |   |   Plank1.uasset
+    |   |   |   Plank2.uasset
+    |   |   |   Pole1.uasset
+    |   |   |   Pole2.uasset
+    |   |   |   Rock.uasset
+    |   |   |   SingleRock1.uasset
+    |   |   |   SingleRock2.uasset
+    |   |   |   SingleRock3.uasset
+    |   |   |   SingleRockSmall1.uasset
+    |   |   |   SingleRockSmall2.uasset
+    |   |   |   SingleRockSmall3.uasset
+    |   |   |   Staircase.uasset
+    |   |   |   Stone1.uasset
+    |   |   |   Stone2.uasset
+    |   |   |   Stone3.uasset
+    |   |   |   StoneWallBent_1.uasset
+    |   |   |   StoneWallBent_2.uasset
+    |   |   |   StoneWallStraight_1.uasset
+    |   |   |   StoneWallStraight_2.uasset
+    |   |   |   StylizedGrass.uasset
+    |   |   |   StylizedGrassSmall.uasset
+    |   |   |   Tree1.uasset
+    |   |   |   Tree2.uasset
+    |   |   |   Tree3.uasset
+    |   |   |   WineBarrelTris_Winebarrel_Low_Baked.uasset
+    |   |   |   WoodLog.uasset
+    |   |   |   
+    |   |   +---NeededForChaosSystem_andElse
+    |   |   |       Jewel.uasset
+    |   |   |       LargeRock1.uasset
+    |   |   |       LargeRock2.uasset
+    |   |   |       SingleRock1.uasset
+    |   |   |       SingleRock2.uasset
+    |   |   |       SingleRock3.uasset
+    |   |   |       
+    |   |   \---Things_we_dont_use
+    |   |           BarrelTris.uasset
+    |   |           BridgeCol.uasset
+    |   |           Campfire.uasset
+    |   |           CaseTris.uasset
+    |   |           ChestAnimated.uasset
+    |   |           ChestAnimated_Physics.uasset
+    |   |           ChestAnimated_Skeleton.uasset
+    |   |           Chest_Static.uasset
+    |   |           Coin.uasset
+    |   |           CrateLargeTris_Box_Tris.uasset
+    |   |           Cup.uasset
+    |   |           Fence_Var1_1.uasset
+    |   |           Fence_Var1_2.uasset
+    |   |           Fence_Var2_1.uasset
+    |   |           Fence_Var2_2.uasset
+    |   |           Fence_Var3_1.uasset
+    |   |           Fence_Var3_2.uasset
+    |   |           GateAnimated.uasset
+    |   |           GateAnimated_Physics.uasset
+    |   |           GateAnimated_Skeleton.uasset
+    |   |           Jewel.uasset
+    |   |           LeafBent.uasset
+    |   |           Log1.uasset
+    |   |           Log2.uasset
+    |   |           Log3.uasset
+    |   |           Logpile.uasset
+    |   |           Plank1.uasset
+    |   |           Plank2.uasset
+    |   |           Pole1.uasset
+    |   |           Pole2.uasset
+    |   |           Rock.uasset
+    |   |           Staircase.uasset
+    |   |           WineBarrelTris_Winebarrel_Low_Baked.uasset
+    |   |           WoodLog.uasset
+    |   |           
+    |   +---Particles
+    |   |       FallingLeafsSystem.uasset
+    |   |       
+    |   \---Textures
+    |           Barrel_Low_Bake1_pbr_diffuse.uasset
+    |           Barrel_Low_Bake1_pbr_metalness.uasset
+    |           Barrel_Low_Bake1_pbr_normal.uasset
+    |           Barrel_Low_Bake1_pbr_roughness.uasset
+    |           Barrel_Low_Bake1_pbr_specular.uasset
+    |           Box_Low_Bake1_pbr_diffuse.uasset
+    |           Box_Low_Bake1_pbr_metalness.uasset
+    |           Box_Low_Bake1_pbr_normal.uasset
+    |           Box_Low_Bake1_pbr_roughness.uasset
+    |           Box_Low_Bake1_pbr_specular.uasset
+    |           Branch_Bake1_pbr_alpha.uasset
+    |           Branch_Bake1_pbr_diffuse.uasset
+    |           Branch_Bake1_pbr_normal.uasset
+    |           Branch_Bake1_pbr_roughness.uasset
+    |           Branch_Bake1_pbr_specular.uasset
+    |           Branch_Bake1_pbr_sss.uasset
+    |           Branch_Bake1_pbr_ssscol.uasset
+    |           BridgeBaked_Bake1_pbr_diffuse.uasset
+    |           BridgeBaked_Bake1_pbr_normal.uasset
+    |           BridgeBaked_Bake1_pbr_roughness.uasset
+    |           BridgeBaked_Bake1_pbr_specular.uasset
+    |           Bush1_Bake1_pbr_diffuse.uasset
+    |           Bush1_Bake1_pbr_normal.uasset
+    |           Bush1_Bake1_pbr_roughness.uasset
+    |           Bush1_Bake1_pbr_specular.uasset
+    |           Bush2_Bake2_pbr_diffuse.uasset
+    |           Bush2_Bake2_pbr_normal.uasset
+    |           Bush2_Bake2_pbr_roughness.uasset
+    |           Bush2_Bake2_pbr_specular.uasset
+    |           Bush3_Bake3_pbr_diffuse.uasset
+    |           Bush3_Bake3_pbr_normal.uasset
+    |           Bush3_Bake3_pbr_roughness.uasset
+    |           Bush3_Bake3_pbr_specular.uasset
+    |           BushPlane_Bake1_pbrs2a_alpha.uasset
+    |           BushPlane_Bake1_pbrs2a_diffuse.uasset
+    |           BushPlane_Bake1_pbrs2a_normal.uasset
+    |           BushPlane_Bake1_pbrs2a_roughness.uasset
+    |           BushPlane_Bake1_pbrs2a_specular.uasset
+    |           BushPlane_Bake1_pbrs2a_sss.uasset
+    |           BushPlane_Bake1_pbrs2a_ssscol.uasset
+    |           Campfire_Bake1_pbr_diffuse.uasset
+    |           Campfire_Bake1_pbr_normal.uasset
+    |           Campfire_Bake1_pbr_roughness.uasset
+    |           Campfire_Bake1_pbr_specular.uasset
+    |           CaseLow_Bake1_pbr_diffuse.uasset
+    |           CaseLow_Bake1_pbr_metalness.uasset
+    |           CaseLow_Bake1_pbr_normal.uasset
+    |           CaseLow_Bake1_pbr_roughness.uasset
+    |           CaseLow_Bake1_pbr_specular.uasset
+    |           ChestBottom_Bake1_pbr_diffuse.uasset
+    |           ChestBottom_Bake1_pbr_metalness.uasset
+    |           ChestBottom_Bake1_pbr_normal.uasset
+    |           ChestBottom_Bake1_pbr_roughness.uasset
+    |           ChestBottom_Bake1_pbr_specular.uasset
+    |           ChestTop_Final_Bake1_pbr_diffuse.uasset
+    |           ChestTop_Final_Bake1_pbr_metalness.uasset
+    |           ChestTop_Final_Bake1_pbr_normal.uasset
+    |           ChestTop_Final_Bake1_pbr_roughness.uasset
+    |           ChestTop_Final_Bake1_pbr_specular.uasset
+    |           Coin_Bake1_pbr_diffuse.uasset
+    |           Coin_Bake1_pbr_metalness.uasset
+    |           Coin_Bake1_pbr_normal.uasset
+    |           Coin_Bake1_pbr_roughness.uasset
+    |           Coin_Bake1_pbr_specular.uasset
+    |           Cup_Bake1_pbr_diffuse.uasset
+    |           Cup_Bake1_pbr_metalness.uasset
+    |           Cup_Bake1_pbr_normal.uasset
+    |           Cup_Bake1_pbr_roughness.uasset
+    |           Cup_Bake1_pbr_specular.uasset
+    |           DirtMat-diffuse.uasset
+    |           DirtMat-height.uasset
+    |           DirtMat-normal.uasset
+    |           DirtMat-roughness.uasset
+    |           Fence_Var1_1_Bake1_pbr_diffuse.uasset
+    |           Fence_Var1_1_Bake1_pbr_normal.uasset
+    |           Fence_Var1_1_Bake1_pbr_roughness.uasset
+    |           Fence_Var1_1_Bake1_pbr_specular.uasset
+    |           Fence_Var1_2_Bake1_pbr_diffuse.uasset
+    |           Fence_Var1_2_Bake1_pbr_normal.uasset
+    |           Fence_Var1_2_Bake1_pbr_roughness.uasset
+    |           Fence_Var1_2_Bake1_pbr_specular.uasset
+    |           Fence_Var2_1_Bake1_pbr_diffuse.uasset
+    |           Fence_Var2_1_Bake1_pbr_normal.uasset
+    |           Fence_Var2_1_Bake1_pbr_roughness.uasset
+    |           Fence_Var2_1_Bake1_pbr_specular.uasset
+    |           Fence_Var2_2_Bake1_pbr_diffuse.uasset
+    |           Fence_Var2_2_Bake1_pbr_normal.uasset
+    |           Fence_Var2_2_Bake1_pbr_roughness.uasset
+    |           Fence_Var2_2_Bake1_pbr_specular.uasset
+    |           Fence_Var3_1_Bake1_pbr_diffuse.uasset
+    |           Fence_Var3_1_Bake1_pbr_metalness.uasset
+    |           Fence_Var3_1_Bake1_pbr_normal.uasset
+    |           Fence_Var3_1_Bake1_pbr_roughness.uasset
+    |           Fence_Var3_1_Bake1_pbr_specular.uasset
+    |           Fence_Var3_2_Bake1_pbr_diffuse.uasset
+    |           Fence_Var3_2_Bake1_pbr_metalness.uasset
+    |           Fence_Var3_2_Bake1_pbr_normal.uasset
+    |           Fence_Var3_2_Bake1_pbr_roughness.uasset
+    |           Fence_Var3_2_Bake1_pbr_specular.uasset
+    |           GateBaked_Bake1_pbr_diffuse.uasset
+    |           GateBaked_Bake1_pbr_metalness.uasset
+    |           GateBaked_Bake1_pbr_normal.uasset
+    |           GateBaked_Bake1_pbr_roughness.uasset
+    |           GateBaked_Bake1_pbr_specular.uasset
+    |           GrassVariation_Texture.uasset
+    |           Jewel_Bake1_pbr_diffuse.uasset
+    |           Jewel_Bake1_pbr_metalness.uasset
+    |           Jewel_Bake1_pbr_normal.uasset
+    |           Jewel_Bake1_pbr_roughness.uasset
+    |           Jewel_Bake1_pbr_specular.uasset
+    |           Jewel_Bake1_pbr_transparency.uasset
+    |           Jewel_Bake1_pbr_transparencyroughness.uasset
+    |           LargeRock1_Bake1_pbr_diffuse.uasset
+    |           LargeRock1_Bake1_pbr_normal.uasset
+    |           LargeRock1_Bake1_pbr_roughness.uasset
+    |           LargeRock1_Bake1_pbr_specular.uasset
+    |           LargeRock2_Bake1_pbr_diffuse.uasset
+    |           LargeRock2_Bake1_pbr_normal.uasset
+    |           LargeRock2_Bake1_pbr_roughness.uasset
+    |           LargeRock2_Bake1_pbr_specular.uasset
+    |           Leaf1SubSurface.uasset
+    |           Leaf1_Bake1_pbr_alpha.uasset
+    |           Leaf1_Bake1_pbr_diffuse.uasset
+    |           Leaf1_Bake1_pbr_normal.uasset
+    |           Leaf1_Bake1_pbr_roughness.uasset
+    |           Leaf1_Bake1_pbr_specular.uasset
+    |           Logpile_Bake1_pbr_diffuse.uasset
+    |           Logpile_Bake1_pbr_normal.uasset
+    |           Logpile_Bake1_pbr_roughness.uasset
+    |           Logpile_Bake1_pbr_specular.uasset
+    |           MaterialGrassMat_diffuse.uasset
+    |           MaterialGrassMat_height.uasset
+    |           MaterialGrassMat_normal.uasset
+    |           MaterialGrassMat_roughness.uasset
+    |           MaterialRockMat_diffuse.uasset
+    |           MaterialRockMat_height.uasset
+    |           MaterialRockMat_normal.uasset
+    |           MaterialRockMat_roughness.uasset
+    |           Plank1_Bake1_pbr_diffuse.uasset
+    |           Plank1_Bake1_pbr_normal.uasset
+    |           Plank1_Bake1_pbr_roughness.uasset
+    |           Plank1_Bake1_pbr_specular.uasset
+    |           Plank2_Bake1_pbr_diffuse.uasset
+    |           Plank2_Bake1_pbr_normal.uasset
+    |           Plank2_Bake1_pbr_roughness.uasset
+    |           Plank2_Bake1_pbr_specular.uasset
+    |           Pole1_Bake1_pbr_diffuse.uasset
+    |           Pole1_Bake1_pbr_normal.uasset
+    |           Pole1_Bake1_pbr_roughness.uasset
+    |           Pole1_Bake1_pbr_specular.uasset
+    |           Pole2_Bake1_pbr_diffuse.uasset
+    |           Pole2_Bake1_pbr_normal.uasset
+    |           Pole2_Bake1_pbr_roughness.uasset
+    |           Pole2_Bake1_pbr_specular.uasset
+    |           SandMat-diffuse.uasset
+    |           SandMat-height.uasset
+    |           SandMat-normal.uasset
+    |           SandMat-roughness.uasset
+    |           SingleLog1_Bake1_pbr_diffuse.uasset
+    |           SingleLog1_Bake1_pbr_normal.uasset
+    |           SingleLog1_Bake1_pbr_roughness.uasset
+    |           SingleLog1_Bake1_pbr_specular.uasset
+    |           SingleLog2_Bake1_pbr_diffuse.uasset
+    |           SingleLog2_Bake1_pbr_normal.uasset
+    |           SingleLog2_Bake1_pbr_roughness.uasset
+    |           SingleLog2_Bake1_pbr_specular.uasset
+    |           SingleLog3_Bake1_pbr_diffuse.uasset
+    |           SingleLog3_Bake1_pbr_normal.uasset
+    |           SingleLog3_Bake1_pbr_roughness.uasset
+    |           SingleLog3_Bake1_pbr_specular.uasset
+    |           SingleRock1_Bake1_pbr_diffuse.uasset
+    |           SingleRock1_Bake1_pbr_normal.uasset
+    |           SingleRock1_Bake1_pbr_roughness.uasset
+    |           SingleRock1_Bake1_pbr_specular.uasset
+    |           SingleRock2_Bake1_pbr_diffuse.uasset
+    |           SingleRock2_Bake1_pbr_normal.uasset
+    |           SingleRock2_Bake1_pbr_roughness.uasset
+    |           SingleRock2_Bake1_pbr_specular.uasset
+    |           SingleRock3_Bake1_pbr_diffuse.uasset
+    |           SingleRock3_Bake1_pbr_normal.uasset
+    |           SingleRock3_Bake1_pbr_roughness.uasset
+    |           SingleRock3_Bake1_pbr_specular.uasset
+    |           SingleRockSmall1_Bake1_pbr_diffuse.uasset
+    |           SingleRockSmall1_Bake1_pbr_normal.uasset
+    |           SingleRockSmall1_Bake1_pbr_roughness.uasset
+    |           SingleRockSmall1_Bake1_pbr_specular.uasset
+    |           SingleRockSmall2_Bake1_pbr_diffuse.uasset
+    |           SingleRockSmall2_Bake1_pbr_normal.uasset
+    |           SingleRockSmall2_Bake1_pbr_roughness.uasset
+    |           SingleRockSmall2_Bake1_pbr_specular.uasset
+    |           SingleRockSmall3_Bake1_pbr_diffuse.uasset
+    |           SingleRockSmall3_Bake1_pbr_normal.uasset
+    |           SingleRockSmall3_Bake1_pbr_roughness.uasset
+    |           SingleRockSmall3_Bake1_pbr_specular.uasset
+    |           Staircase_Bake1_pbr_diffuse.uasset
+    |           Staircase_Bake1_pbr_normal.uasset
+    |           Staircase_Bake1_pbr_roughness.uasset
+    |           Staircase_Bake1_pbr_specular.uasset
+    |           Stone1_Bake1_pbr_diffuse.uasset
+    |           Stone1_Bake1_pbr_normal.uasset
+    |           Stone1_Bake1_pbr_roughness.uasset
+    |           Stone1_Bake1_pbr_specular.uasset
+    |           Stone2_Bake1_pbr_diffuse.uasset
+    |           Stone2_Bake1_pbr_normal.uasset
+    |           Stone2_Bake1_pbr_roughness.uasset
+    |           Stone2_Bake1_pbr_specular.uasset
+    |           Stone3_Bake1_pbr_diffuse.uasset
+    |           Stone3_Bake1_pbr_normal.uasset
+    |           Stone3_Bake1_pbr_roughness.uasset
+    |           Stone3_Bake1_pbr_specular.uasset
+    |           StoneWallBent_1_Bake1_pbr_diffuse.uasset
+    |           StoneWallBent_1_Bake1_pbr_normal.uasset
+    |           StoneWallBent_1_Bake1_pbr_roughness.uasset
+    |           StoneWallBent_1_Bake1_pbr_specular.uasset
+    |           StoneWallBent_2_Bake1_pbr_diffuse.uasset
+    |           StoneWallBent_2_Bake1_pbr_normal.uasset
+    |           StoneWallBent_2_Bake1_pbr_roughness.uasset
+    |           StoneWallBent_2_Bake1_pbr_specular.uasset
+    |           StoneWallStraight_1_Bake1_pbr_diffuse.uasset
+    |           StoneWallStraight_1_Bake1_pbr_normal.uasset
+    |           StoneWallStraight_1_Bake1_pbr_roughness.uasset
+    |           StoneWallStraight_1_Bake1_pbr_specular.uasset
+    |           StoneWallStraight_2_Bake1_pbr_diffuse.uasset
+    |           StoneWallStraight_2_Bake1_pbr_normal.uasset
+    |           StoneWallStraight_2_Bake1_pbr_roughness.uasset
+    |           StoneWallStraight_2_Bake1_pbr_specular.uasset
+    |           Tree1_Bake1_pbr_diffuse.uasset
+    |           Tree1_Bake1_pbr_normal.uasset
+    |           Tree1_Bake1_pbr_roughness.uasset
+    |           Tree1_Bake1_pbr_specular.uasset
+    |           Tree2_Bake1_pbr_diffuse.uasset
+    |           Tree2_Bake1_pbr_normal.uasset
+    |           Tree2_Bake1_pbr_roughness.uasset
+    |           Tree2_Bake1_pbr_specular.uasset
+    |           Tree3_Bake1_pbr_diffuse.uasset
+    |           Tree3_Bake1_pbr_normal.uasset
+    |           Tree3_Bake1_pbr_roughness.uasset
+    |           Tree3_Bake1_pbr_specular.uasset
+    |           WaveNoiseTexture.uasset
+    |           Winebarrel_Low_Bake1_pbr_diffuse.uasset
+    |           Winebarrel_Low_Bake1_pbr_metalness.uasset
+    |           Winebarrel_Low_Bake1_pbr_normal.uasset
+    |           Winebarrel_Low_Bake1_pbr_roughness.uasset
+    |           Winebarrel_Low_Bake1_pbr_specular.uasset
+    |           WoodlandMat_diffuse.uasset
+    |           WoodlandMat_height.uasset
+    |           WoodlandMat_normal.uasset
+    |           WoodlandMat_roughness.uasset
+    |           WoodLog_Bake1_pbr_diffuse.uasset
+    |           WoodLog_Bake1_pbr_normal.uasset
+    |           WoodLog_Bake1_pbr_roughness.uasset
+    |           WoodLog_Bake1_pbr_specular.uasset
+    |           
+    +---UndeadPack
+    |   +---Ghoul
+    |   |   +---Animations
+    |   |   |       Anim_Agr.uasset
+    |   |   |       Anim_Attack_Right.uasset
+    |   |   |       Anim_Death.uasset
+    |   |   |       Anim_Eating_Loop.uasset
+    |   |   |       Anim_Fall.uasset
+    |   |   |       Anim_Hit.uasset
+    |   |   |       Anim_Idle.uasset
+    |   |   |       Anim_Jump_End.uasset
+    |   |   |       Anim_Jump_Start.uasset
+    |   |   |       Anim_Run.uasset
+    |   |   |       Anim_Walk.uasset
+    |   |   |       
+    |   |   +---Materials
+    |   |   |       MI_Ghoul.uasset
+    |   |   |       MI_Ghoul_Decor.uasset
+    |   |   |       M_Ghoul.uasset
+    |   |   |       M_Ghoul_Decor.uasset
+    |   |   |       
+    |   |   +---Mesh
+    |   |   |       SK_Armor.uasset
+    |   |   |       SK_Armor_PhysicsAsset.uasset
+    |   |   |       SK_Ghoul.uasset
+    |   |   |       SK_Ghoul_Full.uasset
+    |   |   |       SK_Ghoul_Full_PhysicsAsset.uasset
+    |   |   |       SK_Ghoul_PhysicsAsset.uasset
+    |   |   |       SK_Ghoul_Skeleton.uasset
+    |   |   |       
+    |   |   \---Textures
+    |   |           T_GhoulDecor_AORM.uasset
+    |   |           T_GhoulDecor_N.uasset
+    |   |           T_Ghoul_AORM.uasset
+    |   |           T_Ghoul_D.uasset
+    |   |           T_Ghoul_Decor_D.uasset
+    |   |           T_Ghoul_E.uasset
+    |   |           T_Ghoul_N.uasset
+    |   |           
+    |   +---Lich
+    |   |   +---Animations
+    |   |   |       Anim_Attack_Left.uasset
+    |   |   |       Anim_Call.uasset
+    |   |   |       Anim_Death.uasset
+    |   |   |       Anim_Emergence.uasset
+    |   |   |       Anim_Hit.uasset
+    |   |   |       Anim_Idle.uasset
+    |   |   |       Anim_Spell.uasset
+    |   |   |       Anim_Walk.uasset
+    |   |   |       
+    |   |   +---Blueprint
+    |   |   |       BP_Lich.uasset
+    |   |   |       
+    |   |   +---Materials
+    |   |   |       MI_Lich_1.uasset
+    |   |   |       M_Lich.uasset
+    |   |   |       M_Smoke_FX.uasset
+    |   |   |       M_Smoke_FX_Inst.uasset
+    |   |   |       
+    |   |   +---Mesh
+    |   |   |       SK_Lich.uasset
+    |   |   |       SK_Lich_Full.uasset
+    |   |   |       SK_Lich_Full_PhysicsAsset.uasset
+    |   |   |       SK_Lich_Full_Skeleton.uasset
+    |   |   |       SK_Lich_PhysicsAsset.uasset
+    |   |   |       
+    |   |   +---Particles
+    |   |   |       P_Smoke_2_FX.uasset
+    |   |   |       P_Smoke_FX.uasset
+    |   |   |       
+    |   |   \---Textures
+    |   |           T_Lich_1_D.uasset
+    |   |           T_Lich_AORM.uasset
+    |   |           T_Lich_E.uasset
+    |   |           T_Lich_Full_Mask.uasset
+    |   |           T_Lich_N.uasset
+    |   |           T_Smoke_2_D.uasset
+    |   |           
+    |   \---SkeletonEnemy
+    |       +---Animations
+    |       |       Anim_Attack_1.uasset
+    |       |       Anim_Death.uasset
+    |       |       Anim_Hit.uasset
+    |       |       Anim_Idle.uasset
+    |       |       Anim_Jump_End.uasset
+    |       |       Anim_Jump_In.uasset
+    |       |       Anim_Jump_Loop.uasset
+    |       |       Anim_Run.uasset
+    |       |       Anim_Walk.uasset
+    |       |       BSPS_Idle_Walk_Run.uasset
+    |       |       Skeleton_AnimBP.uasset
+    |       |       
+    |       +---Materials
+    |       |       MI_Skeleton_01.uasset
+    |       |       MI_Smoke_FX.uasset
+    |       |       M_Skeleton.uasset
+    |       |       M_Smoke_FX.uasset
+    |       |       
+    |       +---Mesh
+    |       |       SK_Skeleton.uasset
+    |       |       SK_Skeleton_Physics.uasset
+    |       |       SK_Skeleton_Skeleton.uasset
+    |       |       
+    |       +---Particles
+    |       |       P_Smoke_FX.uasset
+    |       |       
+    |       \---Textures
+    |               T_Skeleton_1_D.uasset
+    |               T_Skeleton_AORM.uasset
+    |               T_Skeleton_E.uasset
+    |               T_Skeleton_N.uasset
+    |               T_Smoke_2_D.uasset
+    |               
+    +---_External_Assets
+    |   +---2d_assets
+    |   |       Banking.png
+    |   |       Banking.uasset
+    |   |       Buttons.png
+    |   |       Buttons.uasset
+    |   |       cascade.png
+    |   |       cascade.uasset
+    |   |       cascade2.png
+    |   |       cascade2.uasset
+    |   |       cascade3.png
+    |   |       cascade3.uasset
+    |   |       Destruction.license
+    |   |       Destruction.png
+    |   |       Destruction.uasset
+    |   |       Hexagon.license
+    |   |       Hexagon.png
+    |   |       Hexagon.uasset
+    |   |       piume1.png
+    |   |       piume1.uasset
+    |   |       piume2.png
+    |   |       piume2.uasset
+    |   |       piume3.png
+    |   |       piume3.uasset
+    |   |       Slowtime.license
+    |   |       Slowtime.png
+    |   |       Slowtime.uasset
+    |   |       soul.license
+    |   |       soul.png
+    |   |       soul.uasset
+    |   |       soul2.license
+    |   |       soul2.png
+    |   |       soul2.uasset
+    |   |       soul3.license
+    |   |       soul3.png
+    |   |       soul3.uasset
+    |   |       
+    |   +---Audio
+    |   |   \---Foley
+    |   |       \---SoundWaves
+    |   |           +---Body
+    |   |           |       Foley_bs_1p_body_concrete_tumble_01.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_02.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_03.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_04.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_05.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_06.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_07.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_08.uasset
+    |   |           |       Foley_bs_1p_body_concrete_tumble_09.uasset
+    |   |           |       
+    |   |           +---Hand
+    |   |           |   \---Concrete
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_01.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_02.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_03.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_04.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_05.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_06.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_07.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_08.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_09.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_10.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_11.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_12.uasset
+    |   |           |           Foley_hs_1p_barehand_concrete_plant_13.uasset
+    |   |           |           
+    |   |           \---Sneaker
+    |   |               \---Concrete
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_jump_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_land_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_24.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_25.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_26.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_27.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_28.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_runBackwds_29.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_24.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_25.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_26.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_27.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_28.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_run_29.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffPivot_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_24.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_25.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuffWall_26.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_scuff_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_24.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_25.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_26.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_27.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_28.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_strafe_29.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_24.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_25.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_26.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_27.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walkBackwds_28.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_01.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_02.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_03.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_04.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_05.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_06.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_07.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_08.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_09.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_10.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_11.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_12.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_13.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_14.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_15.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_16.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_17.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_18.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_19.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_20.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_21.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_22.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_23.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_24.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_25.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_26.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_27.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_28.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_29.uasset
+    |   |                       Foley_fs_1p_sneaker_concrete_walk_30.uasset
+    |   |                       
+    |   +---Blueprints
+    |   |   \---sky
+    |   |           SM_SkySphere.uasset
+    |   |           T_Moon.uasset
+    |   |           T_Stars.uasset
+    |   |           
+    |   +---ChaosSystemFractures
+    |   |       GC_LargeRock1.uasset
+    |   |       GC_LargeRock2.uasset
+    |   |       GC_SingleRock1.uasset
+    |   |       GC_SingleRock2.uasset
+    |   |       GC_SingleRock3.uasset
+    |   |       
+    |   +---Characters
+    |   |   \---UEFN_Mannequin
+    |   |       +---Animations
+    |   |       |   +---AimOffset
+    |   |       |   |       AO_Blend_Curve.uasset
+    |   |       |   |       BS_Neutral_AO_Stand.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+135_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+135_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+135_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+45_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+45_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+45_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+90_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+90_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X+90_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-135_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-135_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-135_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-45_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-45_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-45_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-90_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-90_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X-90_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X0_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X0_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Crouch_X0_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+135_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+135_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+135_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+45_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+45_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+45_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+90_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+90_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X+90_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-135_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-135_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-135_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-45_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-45_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-45_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-90_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-90_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X-90_Y0.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X0_Y+90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X0_Y-90.uasset
+    |   |       |   |       M_Neutral_AO_Stand_X0_Y0.uasset
+    |   |       |   |       
+    |   |       |   +---Crouch
+    |   |       |   |       M_Neutral_Crouch_Box_B_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_B_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_F_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LL_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LL_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LR_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LR_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_LR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RL_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RL_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RR_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RR_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Box_RR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BL_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BL_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BL_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BL_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BR_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BR_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BR_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BR_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_BR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_B_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_B_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_B_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_B_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FL_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FL_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FL_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FL_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FR_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FR_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FR_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FR_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_FR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_F_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_F_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_F_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Diamond_F_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BL_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BL_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BL_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BL_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BR_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BR_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_BR_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FL_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FL_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FL_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FL_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FR_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FR_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FR_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_FR_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LL_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LL_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LR_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LR_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LR_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_LR_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RL_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RL_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RL_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RL_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RR_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RR_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Hourglass_RR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_045_L.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_045_R.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_090_L.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_090_R.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_135_L.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_135_R.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_180_L.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Turn_180_R.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_B.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_BL.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_BR.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_F.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_FL.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_FR.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_F_L_20.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_F_R_20.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_LL.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_LR.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_RL.uasset
+    |   |       |   |       M_Neutral_Crouch_Loop_RR.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_BL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_BL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_BR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_BR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_B_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_B_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_FL_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_FL_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_FR_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_FR_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_F_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_F_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_LL_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_LL_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_LR_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_LR_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_RL_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_RL_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_RR_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Pivot_RR_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_FL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_FL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_FR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_FR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_F_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_F_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_F_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Prism_F_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_B_L_090.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_B_L_180.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_B_R_090.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_B_R_180.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_F_L_090.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_F_L_180.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_F_R_090.uasset
+    |   |       |   |       M_Neutral_Crouch_Reface_Start_F_R_180.uasset
+    |   |       |   |       M_Neutral_Crouch_Shuffle_LR_to_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Shuffle_LR_to_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Shuffle_RR_to_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Shuffle_RR_to_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Start_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_FR_Rtfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Stop_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_045_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_045_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_090_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_090_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_135_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_135_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_180_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_L_180_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_045_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_045_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_090_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_090_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_135_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_135_Rfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_180_Lfoot.uasset
+    |   |       |   |       M_Neutral_Crouch_Turn_R_180_Rfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Crouch_to_Stand.uasset
+    |   |       |   |       M_Neutral_Transition_Stand_to_Crouch.uasset
+    |   |       |   |       
+    |   |       |   +---Idle
+    |   |       |   |       M_Neutral_Crouch_Idle_Break_v01.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Break_v02.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Break_v03.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Break_v04.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Break_v05.uasset
+    |   |       |   |       M_Neutral_Crouch_Idle_Loop.uasset
+    |   |       |   |       M_Neutral_Idle_turn_left.uasset
+    |   |       |   |       M_Neutral_Idle_turn_right.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Break_v01.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Break_v02.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Break_v03.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Break_v04.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Break_v05.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Break_v06.uasset
+    |   |       |   |       M_Neutral_Stand_Idle_Loop.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_045_L.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_045_R.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_090_L.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_090_R.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_135_L.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_135_R.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_180_L.uasset
+    |   |       |   |       M_Neutral_Stand_Turn_180_R.uasset
+    |   |       |   |       
+    |   |       |   +---Jump
+    |   |       |   |       M_Neutral_Jump_B_Land_Run_Heavy.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Run_Light.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Stand_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Stand_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Stand_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Stand_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Walk_Heavy.uasset
+    |   |       |   |       M_Neutral_Jump_B_Land_Walk_Light.uasset
+    |   |       |   |       M_Neutral_Jump_B_Start_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_B_Start_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Roll_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Roll_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Run_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Run_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Run_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Run_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Sprint_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Sprint_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Sprint_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Sprint_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Stand_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Stand_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Stand_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Stand_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Stumble_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Stumble_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Walk_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Walk_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Walk_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Land_Walk_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Off_Run_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Off_Run_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Off_Walk_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Off_Walk_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Across_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Across_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Cliff_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Cliff_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Run_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Run_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Sprint_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Sprint_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Stand_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Stand_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Walk_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_F_Start_Walk_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Run_Heavy.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Run_Light.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Stand_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Stand_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Stand_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Stand_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Walk_Heavy.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Land_Walk_Light.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Start_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_LL_Start_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_Loop_Fall.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Run_Heavy.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Run_Light.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Stand_Heavy_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Stand_Heavy_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Stand_Light_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Stand_Light_Rfoot.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Walk_Heavy.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Land_Walk_Light.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Start_Lfoot.uasset
+    |   |       |   |       M_Neutral_Jump_RL_Start_Rfoot.uasset
+    |   |       |   |       
+    |   |       |   +---Run
+    |   |       |   |       BS1D_Additive_Lean_Run.uasset
+    |   |       |   |       M_Neutral_Run_Arc_Small_L.uasset
+    |   |       |   |       M_Neutral_Run_Arc_Small_R.uasset
+    |   |       |   |       M_Neutral_Run_Arc_Tight_L.uasset
+    |   |       |   |       M_Neutral_Run_Arc_Tight_R.uasset
+    |   |       |   |       M_Neutral_Run_Arc_Wide_L.uasset
+    |   |       |   |       M_Neutral_Run_Arc_Wide_R.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_B_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_F_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LL_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LL_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LR_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LR_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_LR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RL_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RL_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RR_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RR_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Box_RR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Circle_Strafe_L.uasset
+    |   |       |   |       M_Neutral_Run_Circle_Strafe_R.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BL_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BL_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BL_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BL_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BR_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BR_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BR_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BR_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_BR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_B_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_B_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_B_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_B_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FL_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FL_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FL_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FL_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FR_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FR_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FR_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FR_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_FR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_F_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_F_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_F_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Diamond_F_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BL_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BL_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BL_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BL_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BR_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BR_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BR_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_BR_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FL_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FL_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FL_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FL_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FR_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FR_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FR_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_FR_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LL_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LL_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LR_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LR_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LR_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_LR_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RL_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RL_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RL_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RL_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RR_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RR_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Hourglass_RR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Base.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Left.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Left_into.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Left_out.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Right.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Right_into.uasset
+    |   |       |   |       M_Neutral_Run_Lean_Pose_Right_out.uasset
+    |   |       |   |       M_Neutral_Run_Loop_B.uasset
+    |   |       |   |       M_Neutral_Run_Loop_BL.uasset
+    |   |       |   |       M_Neutral_Run_Loop_BR.uasset
+    |   |       |   |       M_Neutral_Run_Loop_F.uasset
+    |   |       |   |       M_Neutral_Run_Loop_FL.uasset
+    |   |       |   |       M_Neutral_Run_Loop_FR.uasset
+    |   |       |   |       M_Neutral_Run_Loop_F_L_20.uasset
+    |   |       |   |       M_Neutral_Run_Loop_F_R_20.uasset
+    |   |       |   |       M_Neutral_Run_Loop_LL.uasset
+    |   |       |   |       M_Neutral_Run_Loop_LR.uasset
+    |   |       |   |       M_Neutral_Run_Loop_LR_offset.uasset
+    |   |       |   |       M_Neutral_Run_Loop_RL.uasset
+    |   |       |   |       M_Neutral_Run_Loop_RR.uasset
+    |   |       |   |       M_Neutral_Run_Loop_RR_offset.uasset
+    |   |       |   |       M_Neutral_Run_Loop_Strafe_BR.uasset
+    |   |       |   |       M_Neutral_Run_Loop_Strafe_FL.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_BL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_BL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_BR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_BR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_B_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_B_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_FL_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_FL_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_FR_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_FR_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_F_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_F_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_LL_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_LL_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_LR_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_LR_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_RL_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_RL_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_RR_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pivot_RR_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Pose_F_hold.uasset
+    |   |       |   |       M_Neutral_Run_Prism_FL_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_FL_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_FR_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_FR_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_F_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_F_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_F_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Prism_F_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_B_L_090.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_B_L_180.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_B_R_090.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_B_R_180.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_F_L_090.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_F_L_180.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_F_R_090.uasset
+    |   |       |   |       M_Neutral_Run_Reface_Start_F_R_180.uasset
+    |   |       |   |       M_Neutral_Run_Shuffle_LR_to_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Shuffle_LR_to_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Shuffle_RR_to_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Shuffle_RR_to_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Spin_F_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Start_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_BL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_BL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_BR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_BR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_B_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_B_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_LL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_LL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_LR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_LR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_RL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_RL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_RR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Stop_RR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_045_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_045_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_090_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_090_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_135_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_135_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_180_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_L_180_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_045_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_045_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_090_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_090_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_135_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_135_Rfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_180_Lfoot.uasset
+    |   |       |   |       M_Neutral_Run_Turn_R_180_Rfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Sprint_to_Run_Lfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Sprint_to_Run_Rfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Walk_to_Run_Lfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Walk_to_Run_Rfoot.uasset
+    |   |       |   |       
+    |   |       |   +---Sprint
+    |   |       |   |       M_Neutral_Sprint_Diamond_FL_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Diamond_FL_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Diamond_FR_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Diamond_FR_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Loop_F.uasset
+    |   |       |   |       M_Neutral_Sprint_Loop_FL.uasset
+    |   |       |   |       M_Neutral_Sprint_Loop_FR.uasset
+    |   |       |   |       M_Neutral_Sprint_Loop_F_L_20.uasset
+    |   |       |   |       M_Neutral_Sprint_Loop_F_R_20.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_base.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_L_hold.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_L_into.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_L_out.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_R_hold.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_R_into.uasset
+    |   |       |   |       M_Neutral_Sprint_Pose_Lean_R_out.uasset
+    |   |       |   |       M_Neutral_Sprint_Reface_Start_F_L_090.uasset
+    |   |       |   |       M_Neutral_Sprint_Reface_Start_F_L_180.uasset
+    |   |       |   |       M_Neutral_Sprint_Reface_Start_F_R_090.uasset
+    |   |       |   |       M_Neutral_Sprint_Reface_Start_F_R_180.uasset
+    |   |       |   |       M_Neutral_Sprint_Start_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Start_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Start_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Start_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Start_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Start_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Stop_FL_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Stop_FL_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Stop_FR_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Stop_FR_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Stop_F_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Stop_F_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_L_090_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_L_090_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_L_180_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_L_180_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_R_090_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_R_090_Rfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_R_180_Lfoot.uasset
+    |   |       |   |       M_Neutral_Sprint_Turn_R_180_Rfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Run_to_Sprint_Lfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Run_to_Sprint_Rfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Walk_to_Sprint_Lfoot.uasset
+    |   |       |   |       M_Neutral_Transition_Walk_to_Sprint_Rfoot.uasset
+    |   |       |   |       
+    |   |       |   +---Traversal
+    |   |       |   |   +---Catch
+    |   |       |   |   |   +---Cliff
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Cliff_high_stand.uasset
+    |   |       |   |   |   |       
+    |   |       |   |   |   +---Hurdle
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_high_run.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_high_stand.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_high_walk.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_low_run.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_low_stand.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_low_walk.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_med_run.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_med_stand.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Hurdle_med_walk.uasset
+    |   |       |   |   |   |       
+    |   |       |   |   |   +---Mantle
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Mantle_low_run.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Mantle_low_stand.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Mantle_low_walk.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Mantle_med_run.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Mantle_med_stand.uasset
+    |   |       |   |   |   |       M_Neutral_Traversal_Catch_Mantle_med_walk.uasset
+    |   |       |   |   |   |       
+    |   |       |   |   |   \---Vault
+    |   |       |   |   |           M_Neutral_Traversal_Catch_Vault_high.uasset
+    |   |       |   |   |           M_Neutral_Traversal_Catch_Vault_low.uasset
+    |   |       |   |   |           M_Neutral_Traversal_Catch_Vault_med.uasset
+    |   |       |   |   |           
+    |   |       |   |   +---Climb
+    |   |       |   |   |       M_Neutral_Traversal_Climb_Start_2_5_run_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Climb_Start_2_5_run_F_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Climb_Start_2_5_stand_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Climb_Start_2_5_stand_F_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Climb_Start_2_5_walk_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Climb_Start_2_5_walk_F_Rfoot.uasset
+    |   |       |   |   |       
+    |   |       |   |   +---Hurdle
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_run_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_run_F_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_run_F_V2_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_run_F_V2_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_stand_F_V2_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_stand_F_V2_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_walk_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_walk_F_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_walk_F_V2_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Hurdle_1_0_walk_F_V2_Rfoot.uasset
+    |   |       |   |   |       
+    |   |       |   |   +---Mantle
+    |   |       |   |   |       M_Neutral_Traversal_Mantle_1_0_run_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Mantle_1_0_run_F_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Mantle_1_0_stand_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Mantle_1_0_stand_F_Rfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Mantle_1_0_walk_F_Lfoot.uasset
+    |   |       |   |   |       M_Neutral_Traversal_Mantle_1_0_walk_F_Rfoot.uasset
+    |   |       |   |   |       
+    |   |       |   |   \---Vault
+    |   |       |   |           M_Neutral_Traversal_Vault_1_0_run_F_Lfoot.uasset
+    |   |       |   |           M_Neutral_Traversal_Vault_1_0_stand_F_Lfoot.uasset
+    |   |       |   |           M_Neutral_Traversal_Vault_1_0_walk_F_Rfoot.uasset
+    |   |       |   |           
+    |   |       |   \---Walk
+    |   |       |           M_Neutral_Transition_Run_to_Walk_Lfoot.uasset
+    |   |       |           M_Neutral_Transition_Run_to_Walk_Rfoot.uasset
+    |   |       |           M_Neutral_Transition_Sprint_to_Walk_Lfoot.uasset
+    |   |       |           M_Neutral_Transition_Sprint_to_Walk_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Arc_F_Small_L.uasset
+    |   |       |           M_Neutral_Walk_Arc_F_Small_R.uasset
+    |   |       |           M_Neutral_Walk_Arc_F_Tight_L.uasset
+    |   |       |           M_Neutral_Walk_Arc_F_Tight_R.uasset
+    |   |       |           M_Neutral_Walk_Arc_F_Wide_L.uasset
+    |   |       |           M_Neutral_Walk_Arc_F_Wide_R.uasset
+    |   |       |           M_Neutral_Walk_Box_B_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_B_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_F_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LL_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LL_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LL_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LL_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LR_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LR_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LR_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_LR_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RL_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RL_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RL_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RL_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RR_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RR_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RR_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Box_RR_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Circle_Strafe_L.uasset
+    |   |       |           M_Neutral_Walk_Circle_Strafe_R.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BL_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BL_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BL_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BL_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BL_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BL_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BR_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BR_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BR_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BR_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BR_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_BR_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_B_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_B_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_B_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_B_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FL_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FL_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FL_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FL_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FL_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FL_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FR_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FR_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FR_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FR_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FR_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_FR_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_F_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_F_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_F_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Diamond_F_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BL_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BL_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BL_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BL_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BR_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BR_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BR_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_BR_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FL_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FL_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FL_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FL_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FR_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FR_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FR_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_FR_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LL_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LL_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LL_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LL_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LR_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LR_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LR_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_LR_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RL_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RL_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RL_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RL_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RR_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RR_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RR_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Hourglass_RR_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Loop_B.uasset
+    |   |       |           M_Neutral_Walk_Loop_BL.uasset
+    |   |       |           M_Neutral_Walk_Loop_BR.uasset
+    |   |       |           M_Neutral_Walk_Loop_F.uasset
+    |   |       |           M_Neutral_Walk_Loop_FL.uasset
+    |   |       |           M_Neutral_Walk_Loop_FR.uasset
+    |   |       |           M_Neutral_Walk_Loop_F_L_20.uasset
+    |   |       |           M_Neutral_Walk_Loop_F_R_20.uasset
+    |   |       |           M_Neutral_Walk_Loop_LL.uasset
+    |   |       |           M_Neutral_Walk_Loop_LR.uasset
+    |   |       |           M_Neutral_Walk_Loop_LR_offset.uasset
+    |   |       |           M_Neutral_Walk_Loop_RL.uasset
+    |   |       |           M_Neutral_Walk_Loop_RR.uasset
+    |   |       |           M_Neutral_Walk_Loop_RR_offset.uasset
+    |   |       |           M_Neutral_Walk_Pivot_BL_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_BL_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_BR_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_BR_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_B_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_B_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_FL_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_FL_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_FR_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_FR_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_F_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_F_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_LL_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_LL_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_LR_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_LR_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_RL_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_RL_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_RR_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Pivot_RR_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_FL_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_FL_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_FR_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_FR_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_F_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_F_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_F_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Prism_F_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_B_L_090.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_B_L_180.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_B_R_090.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_B_R_180.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_F_L_090.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_F_L_180.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_F_L_180_backstep.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_F_R_090.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_F_R_180.uasset
+    |   |       |           M_Neutral_Walk_Reface_Start_F_R_180_backstep.uasset
+    |   |       |           M_Neutral_Walk_Shuffle_F_RFF_to_LFF_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Shuffle_F_RFF_to_LFF_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Shuffle_LR_to_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Shuffle_LR_to_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Shuffle_RR_to_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Shuffle_RR_to_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Spin_LL_to_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Spin_LL_to_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Start_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_BL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_BL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_BR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_BR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_B_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_B_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_FL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_FL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_FR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_FR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_F_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_F_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_LL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_LL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_LR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_LR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_RL_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_RL_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_RR_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Stop_RR_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_045_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_045_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_090_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_090_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_135_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_135_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_180_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_L_180_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_045_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_045_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_090_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_090_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_135_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_135_Rfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_180_Lfoot.uasset
+    |   |       |           M_Neutral_Walk_Turn_R_180_Rfoot.uasset
+    |   |       |           
+    |   |       \---Textures
+    |   |               T_UEFN_Mannequin_D.uasset
+    |   |               T_UEFN_Mannequin_Mask_LArm.uasset
+    |   |               T_UEFN_Mannequin_Mask_LLeg.uasset
+    |   |               T_UEFN_Mannequin_Mask_RArm.uasset
+    |   |               T_UEFN_Mannequin_Mask_RLeg.uasset
+    |   |               T_UEFN_Mannequin_Mask_Torso.uasset
+    |   |               T_UEFN_Mannequin_N.uasset
+    |   |               
+    |   +---Collectables
+    |   |   +---dragonballs
+    |   |   |       Material_001.uasset
+    |   |   |       Material_002.uasset
+    |   |   |       Object_10.uasset
+    |   |   |       Object_11.uasset
+    |   |   |       Object_13.uasset
+    |   |   |       Object_14.uasset
+    |   |   |       Object_16.uasset
+    |   |   |       Object_17.uasset
+    |   |   |       Object_19.uasset
+    |   |   |       Object_20.uasset
+    |   |   |       Object_22.uasset
+    |   |   |       Object_23.uasset
+    |   |   |       Object_4.uasset
+    |   |   |       Object_5.uasset
+    |   |   |       Object_7.uasset
+    |   |   |       Object_8.uasset
+    |   |   |       SM_Full_Ballz.uasset
+    |   |   |       
+    |   |   +---estus
+    |   |   |       Background1.uasset
+    |   |   |       Background1_baseColor.uasset
+    |   |   |       Background1_metallicRoughness.uasset
+    |   |   |       Background1_normal.uasset
+    |   |   |       Background_Background1_0.uasset
+    |   |   |       Base_Estus_Flask1_0.uasset
+    |   |   |       Blood1.uasset
+    |   |   |       Blood1_baseColor.uasset
+    |   |   |       Blood1_metallicRoughness.uasset
+    |   |   |       Blood1_normal.uasset
+    |   |   |       Blood_Blood1_0.uasset
+    |   |   |       Blood_Vial1.uasset
+    |   |   |       Blood_Vial1_baseColor.uasset
+    |   |   |       Blood_Vial1_metallicRoughness.uasset
+    |   |   |       Blood_Vial1_normal.uasset
+    |   |   |       Blood_Vial_Blood_Vial1_0.uasset
+    |   |   |       Cork_Blood_Vial1_0.uasset
+    |   |   |       Estus1.uasset
+    |   |   |       Estus1_baseColor.uasset
+    |   |   |       Estus1_emissive.uasset
+    |   |   |       Estus1_metallicRoughness.uasset
+    |   |   |       Estus1_normal.uasset
+    |   |   |       Estus_Estus1_0.uasset
+    |   |   |       Estus_Flask1.uasset
+    |   |   |       Estus_Flask1_baseColor.uasset
+    |   |   |       Estus_Flask1_metallicRoughness.uasset
+    |   |   |       Estus_Flask1_normal.uasset
+    |   |   |       Estus_Flask_Estus_Flask1_0.uasset
+    |   |   |       Label_Blood_Vial1_0.uasset
+    |   |   |       material.uasset
+    |   |   |       material_baseColor.uasset
+    |   |   |       material_emissive.uasset
+    |   |   |       material_metallicRoughness.uasset
+    |   |   |       material_normal.uasset
+    |   |   |       Particles1_FX1_0.uasset
+    |   |   |       Particles_FX1_0.uasset
+    |   |   |       Smoke_FX1_0.uasset
+    |   |   |       SM_Full_BloodVial.uasset
+    |   |   |       SM_Full_estus.uasset
+    |   |   |       
+    |   |   +---pokeball
+    |   |   |       Material_001.uasset
+    |   |   |       Material_002.uasset
+    |   |   |       Material_003.uasset
+    |   |   |       Material_004.uasset
+    |   |   |       PokeBall.uasset
+    |   |   |       
+    |   |   +---precursor-orb
+    |   |   |       phong2SG.uasset
+    |   |   |       precursor_orb.uasset
+    |   |   |       precursor_orb_texture_0.uasset
+    |   |   |       precursor_orb_texture_1.uasset
+    |   |   |       precursor_orb_texture_2.uasset
+    |   |   |       
+    |   |   +---rupee
+    |   |   |       Rupee.uasset
+    |   |   |       Rupee_aiSS.uasset
+    |   |   |       
+    |   |   \---triforce
+    |   |           SM_Full_Triforce.uasset
+    |   |           Triforce.uasset
+    |   |           Triforce1.uasset
+    |   |           Triforce_BaseColor.uasset
+    |   |           Triforce_Metallic.uasset
+    |   |           Triforce_Roughness.uasset
+    |   |           
+    |   +---Environment
+    |   |   \---LevelPrototyping
+    |   |       \---Textures
+    |   |               T_Grid_Crosses.uasset
+    |   |               T_Hologrid.uasset
+    |   |               T_Paint_Diffuse.uasset
+    |   |               T_Paint_Glossiness.uasset
+    |   |               T_Paint_Normal.uasset
+    |   |               
+    |   +---Fonts
+    |   |       Berry_Rotunda.uasset
+    |   |       Berry_Rotunda_Font.uasset
+    |   |       calibri.uasset
+    |   |       calibril.uasset
+    |   |       calibri_Font.uasset
+    |   |       
+    |   +---Materials
+    |   |   \---MWLandscapeAutoMaterial
+    |   |       \---Textures
+    |   |           |   TEX_MW_Temp_col.uasset
+    |   |           |   TEX_MW_Temp_ColorChecker.uasset
+    |   |           |   TEX_MW_Temp_msk.uasset
+    |   |           |   TEX_MW_Temp_nrm.uasset
+    |   |           |   
+    |   |           +---Bake
+    |   |           |       TRT_LandscapeLayerBake1k.uasset
+    |   |           |       TRT_LandscapeLayerBake2k.uasset
+    |   |           |       TRT_LandscapeLayerBake4k.uasset
+    |   |           |       
+    |   |           +---Cover
+    |   |           |       TEX_MWAM_CoverRocks_col.uasset
+    |   |           |       TEX_MWAM_CoverRocks_nrm.uasset
+    |   |           |       
+    |   |           +---Extra
+    |   |           |       TEX_MWAM_Variation_msk.uasset
+    |   |           |       TEX_MWAM_Variation_nrm.uasset
+    |   |           |       
+    |   |           +---FX
+    |   |           |       TEX_MW_CloudGradientA.uasset
+    |   |           |       TEX_MW_CloudGradientB.uasset
+    |   |           |       TEX_MW_CloudGradientC.uasset
+    |   |           |       TEX_MW_CloudWeatherA.uasset
+    |   |           |       TEX_MW_CloudWeatherB.uasset
+    |   |           |       TEX_MW_CloudWeatherC.uasset
+    |   |           |       TEX_MW_Noise_msk.uasset
+    |   |           |       TEX_MW_WaterA_nrm.uasset
+    |   |           |       
+    |   |           +---Ground
+    |   |           |       TEX_MWAM_Dirt_col.uasset
+    |   |           |       TEX_MWAM_Dirt_nrm.uasset
+    |   |           |       TEX_MWAM_Grass_col.uasset
+    |   |           |       TEX_MWAM_Grass_nrm.uasset
+    |   |           |       TEX_MWAM_Rock_col.uasset
+    |   |           |       TEX_MWAM_Rock_nrm.uasset
+    |   |           |       TEX_MWAM_SandA_col.uasset
+    |   |           |       TEX_MWAM_SandA_nrm.uasset
+    |   |           |       TEX_MWAM_SandC_col.uasset
+    |   |           |       TEX_MWAM_SandC_nrm.uasset
+    |   |           |       TEX_MWAM_Snow_col.uasset
+    |   |           |       TEX_MWAM_Snow_nrm.uasset
+    |   |           |       TEX_MWAM_Stones_col.uasset
+    |   |           |       TEX_MWAM_Stones_nrm.uasset
+    |   |           |       
+    |   |           \---Plants
+    |   |                   TEX_MWAM_Grass_col.uasset
+    |   |                   TEX_MWAM_Grass_nrm.uasset
+    |   |                   
+    |   \---meshes
+    |       \---chest
+    |               chest.uasset
+    |               chest_Anim.uasset
+    |               chest_PhysicsAsset.uasset
+    |               chest_Skeleton.uasset
+    |               Closed.uasset
+    |               Open.uasset
+    |               Sunduk.uasset
+    |               Sunduk_baseColor.uasset
+    |               Sunduk_metallicRoughness.uasset
+    |               Sunduk_normal.uasset
+    |               
+    +---__ExternalActors__
+    |   \---levels
+    |       \---MainMenu_PiattaformaPillar
+    |           +---0
+    |           |   +---31
+    |           |   |       8PMXJSFNENONL59HARB8ED.uasset
+    |           |   |       
+    |           |   +---4D
+    |           |   |       9WMXH0LJ7LAUOVQY7FF4WG.uasset
+    |           |   |       
+    |           |   +---5F
+    |           |   |       653FNADAFMNUCYKKH3074F.uasset
+    |           |   |       
+    |           |   +---74
+    |           |   |       SR6QSHDDIO3LKME8ZROI50.uasset
+    |           |   |       
+    |           |   +---EE
+    |           |   |       RRLVPZNW36J4QVS95WPMDY.uasset
+    |           |   |       
+    |           |   +---HS
+    |           |   |       46728V7LZ99BRLE9709PE1.uasset
+    |           |   |       
+    |           |   +---L0
+    |           |   |       3XQCOYXDCC9MPS0NBJY8DT.uasset
+    |           |   |       
+    |           |   +---OV
+    |           |   |       K7ZU71B5VMDY5T1UET6MSV.uasset
+    |           |   |       
+    |           |   +---QM
+    |           |   |       ZE5PTKQSL2JZH4V6M8N3G6.uasset
+    |           |   |       
+    |           |   +---R0
+    |           |   |       NKXKZ3FNLICCP41L885SF0.uasset
+    |           |   |       
+    |           |   +---RD
+    |           |   |       T4F868U9QRHX85UQWRTVWY.uasset
+    |           |   |       
+    |           |   \---ZE
+    |           |           5UFU82T4YQYFPHY3JDNRLW.uasset
+    |           |           
+    |           +---1
+    |           |   +---30
+    |           |   |       T64XC45J13SOFIVJSQZXZL.uasset
+    |           |   |       
+    |           |   +---7Z
+    |           |   |       38RN5WMEOUJU9HH4ORHQGC.uasset
+    |           |   |       
+    |           |   +---O0
+    |           |   |       5CPJ6X6K3QH68PNO888F1I.uasset
+    |           |   |       
+    |           |   +---PL
+    |           |   |       2X3VTOH1RPCJD8OO9QBG79.uasset
+    |           |   |       
+    |           |   +---XD
+    |           |   |       0G6HMIZQKG7BBBGWA2I6WF.uasset
+    |           |   |       
+    |           |   \---XJ
+    |           |           R8GUTCWTV8381ELNJYIE6M.uasset
+    |           |           
+    |           +---2
+    |           |   +---2G
+    |           |   |       N4O21EWO60W29PDO6A25WE.uasset
+    |           |   |       
+    |           |   +---54
+    |           |   |       WRNQP2LJ5LWALMH5FJHOOG.uasset
+    |           |   |       
+    |           |   +---62
+    |           |   |       PQZH8S6DM2GQ591KX2YPMN.uasset
+    |           |   |       
+    |           |   +---9W
+    |           |   |       48FUZ6NXSYNBB8Z8D8P5WY.uasset
+    |           |   |       
+    |           |   +---BN
+    |           |   |       CYO4XA298EACOQSWOKNWFZ.uasset
+    |           |   |       
+    |           |   +---SO
+    |           |   |       BRN95SD8F924HLB157OTGG.uasset
+    |           |   |       
+    |           |   +---UT
+    |           |   |       SFDOJH3504O25S7Z5MDNY0.uasset
+    |           |   |       
+    |           |   \---ZF
+    |           |           PNNAJIV2AL0P3UZ1KF7RGM.uasset
+    |           |           
+    |           +---3
+    |           |   +---38
+    |           |   |       W2RNWXFIAPMENE5D625ERZ.uasset
+    |           |   |       
+    |           |   +---Q5
+    |           |   |       ZG54QX03ELOQDU6L4K7OBA.uasset
+    |           |   |       
+    |           |   +---SQ
+    |           |   |       07DU6OKNOG4ZQT52GUJ7SC.uasset
+    |           |   |       
+    |           |   +---U6
+    |           |   |       0UYBXMD4RMRB495C1E4M1A.uasset
+    |           |   |       
+    |           |   +---UW
+    |           |   |       GQQDFTKEJN9ZWRK1P5RRVM.uasset
+    |           |   |       
+    |           |   \---XU
+    |           |           852AT108P6VJ1Y71KA9MOY.uasset
+    |           |           
+    |           +---4
+    |           |   +---1P
+    |           |   |       WIFYI9U3BQLDX0MDEUUBPK.uasset
+    |           |   |       
+    |           |   +---2W
+    |           |   |       WEO42MZU3F79XU5LMXYI7D.uasset
+    |           |   |       
+    |           |   +---3G
+    |           |   |       2QYD49SOUYH4L01QENPEIO.uasset
+    |           |   |       
+    |           |   +---BB
+    |           |   |       VLO7A81QVSBU0XPKEYVQ04.uasset
+    |           |   |       
+    |           |   +---CS
+    |           |   |       I1XYAEWYDA9R142JXV9JIG.uasset
+    |           |   |       
+    |           |   +---CY
+    |           |   |       L53JFT571MOY5EA9H04OYB.uasset
+    |           |   |       
+    |           |   +---D6
+    |           |   |       7P7AUXV785SGD0SD1TIZIM.uasset
+    |           |   |       
+    |           |   +---DJ
+    |           |   |       OKYRRU7UWTPDP8AD7I266U.uasset
+    |           |   |       
+    |           |   +---HG
+    |           |   |       GYECDB9Q832DMCPZPNZA33.uasset
+    |           |   |       
+    |           |   \---WC
+    |           |           NXWGN0IPVDE8Z8FBXJDX9J.uasset
+    |           |           
+    |           +---5
+    |           |   +---12
+    |           |   |       IQOSZ1RWDVSF66HY78MHMF.uasset
+    |           |   |       
+    |           |   +---4O
+    |           |   |       A18FSP0TOT95SCC5XQ8UCF.uasset
+    |           |   |       
+    |           |   +---5L
+    |           |   |       RNLCLCE18VFNCAKXYLEEM6.uasset
+    |           |   |       
+    |           |   +---D9
+    |           |   |       ETDGB3QPGLDZVX1JPVP261.uasset
+    |           |   |       
+    |           |   +---DP
+    |           |   |       8AZEK3563T4LCXDE2M5F7C.uasset
+    |           |   |       
+    |           |   +---E0
+    |           |   |       2XCQS2XS3IYVKQHCTG6CQU.uasset
+    |           |   |       
+    |           |   +---EY
+    |           |   |       PMGL8LPFB8HLL5CQMTFRL0.uasset
+    |           |   |       
+    |           |   +---G5
+    |           |   |       VZ2FIYZZOG536I8U41BZRU.uasset
+    |           |   |       
+    |           |   +---HM
+    |           |   |       4HUYDSWTXYLN87IHFTLWQJ.uasset
+    |           |   |       
+    |           |   +---I4
+    |           |   |       ZEDPQFZQRYOO5HAH66FCLE.uasset
+    |           |   |       
+    |           |   +---ME
+    |           |   |       WUYOC29UR1JE1OIT5MCINZ.uasset
+    |           |   |       
+    |           |   \---QU
+    |           |           ESK4BWVW63UI71L2PSR7XP.uasset
+    |           |           
+    |           +---6
+    |           |   +---44
+    |           |   |       P9RO7R313JGVZCI4CVIYFU.uasset
+    |           |   |       
+    |           |   +---68
+    |           |   |       MLKXGTD8S1B5TUNQK9N2DV.uasset
+    |           |   |       
+    |           |   +---9M
+    |           |   |       MJFQNX05EZGEGR3RCYLFO2.uasset
+    |           |   |       
+    |           |   +---E1
+    |           |   |       LZ7RMZ4MUJ6F0QTHVBIQJQ.uasset
+    |           |   |       
+    |           |   +---EM
+    |           |   |       KWM7IAVAWQZJV1MAKTZW5Z.uasset
+    |           |   |       
+    |           |   +---JH
+    |           |   |       4EWXY1OH7MHP61IGTS4KKC.uasset
+    |           |   |       
+    |           |   +---MA
+    |           |   |       1LBH5PLKAME671EVRFKV17.uasset
+    |           |   |       
+    |           |   \---XQ
+    |           |           KFKL2QML00SJX3MIS4ORX9.uasset
+    |           |           
+    |           +---7
+    |           |   +---0W
+    |           |   |       AVPBAX3SVVFXW1F0ZBK3CE.uasset
+    |           |   |       
+    |           |   +---1D
+    |           |   |       XKVHP3DFL1T6CLWZ06NUNF.uasset
+    |           |   |       
+    |           |   +---8O
+    |           |   |       XZUGDSH73B6IBHYY3IANA0.uasset
+    |           |   |       
+    |           |   +---EK
+    |           |   |       7QJWBM2UYB2D8CMWZG36DA.uasset
+    |           |   |       S19FGKA5V8CNW3KEYK8MTQ.uasset
+    |           |   |       
+    |           |   +---G0
+    |           |   |       7I78GF0C3HVTRUQ0PKVGTA.uasset
+    |           |   |       
+    |           |   +---J3
+    |           |   |       SYZ8JZF8EDVH5XFSAFGI3Y.uasset
+    |           |   |       
+    |           |   +---JH
+    |           |   |       EP4NWIE6W4EM8865PV2JVX.uasset
+    |           |   |       
+    |           |   +---KY
+    |           |   |       U9GBJESKMICGSFRDGMH0W9.uasset
+    |           |   |       
+    |           |   +---N2
+    |           |   |       L6QMJ05K4YZU21PMO0DCIW.uasset
+    |           |   |       
+    |           |   +---RT
+    |           |   |       89ZL2HR5SJHY4H7JRXLZJ3.uasset
+    |           |   |       
+    |           |   +---SP
+    |           |   |       8DO9YKF482MM21X8G745FB.uasset
+    |           |   |       
+    |           |   \---XS
+    |           |           6MH8CE3Y4VKQIE05NWUL60.uasset
+    |           |           
+    |           +---8
+    |           |   +---2Y
+    |           |   |       JW0KR39XODAQRLBVRF0WU7.uasset
+    |           |   |       
+    |           |   +---IA
+    |           |   |       P3XCXCQZ96CV5K26ECKY5C.uasset
+    |           |   |       
+    |           |   +---O4
+    |           |   |       PF8PRWLPSBT4CB19V6NQBE.uasset
+    |           |   |       
+    |           |   +---R6
+    |           |   |       YMC4FTBAZ2MLNORJWE28WR.uasset
+    |           |   |       
+    |           |   +---UC
+    |           |   |       TPJ3P5PGCXNS1JOITSX69H.uasset
+    |           |   |       
+    |           |   \---US
+    |           |           CVZYU2R3ABXXGEY8P0OQLG.uasset
+    |           |           
+    |           +---9
+    |           |   +---20
+    |           |   |       ZGICOQAOIOKETFN45NJ9SP.uasset
+    |           |   |       
+    |           |   +---65
+    |           |   |       EEB37HYZPOGPZEYPTBTR1O.uasset
+    |           |   |       
+    |           |   +---6C
+    |           |   |       GAQ09ADKG4TZ6KQTJY70DR.uasset
+    |           |   |       
+    |           |   +---CF
+    |           |   |       S1Q1EMMIYAD2JZ1B9ZKD56.uasset
+    |           |   |       
+    |           |   +---K8
+    |           |   |       LD55CAK2FOS1J3155V3R3F.uasset
+    |           |   |       
+    |           |   +---XZ
+    |           |   |       5XM3DDEDMFTJBWS0GVXCVQ.uasset
+    |           |   |       
+    |           |   \---Z2
+    |           |           PEZE5BHR6ANT917R85PGFR.uasset
+    |           |           
+    |           +---A
+    |           |   +---1G
+    |           |   |       WCO76QRVOG3HBNPCCWEPCM.uasset
+    |           |   |       
+    |           |   +---F6
+    |           |   |       DVCCEQXTUBERYYGP39P6AM.uasset
+    |           |   |       
+    |           |   +---O1
+    |           |   |       DTDQB8JC00E0ESIYZ6MTA0.uasset
+    |           |   |       
+    |           |   +---PG
+    |           |   |       TDK1F4KR84IR2G97QJOEEC.uasset
+    |           |   |       
+    |           |   +---SN
+    |           |   |       OPPLBUZ67L82Q60LFPHC3C.uasset
+    |           |   |       
+    |           |   +---TV
+    |           |   |       0Z095WNIA8A4KYV4R6P03N.uasset
+    |           |   |       
+    |           |   \---XG
+    |           |           H26YMZCD9JWKT4544P2BY9.uasset
+    |           |           
+    |           +---B
+    |           |   +---2U
+    |           |   |       SX0J5AR2FQEA1AEJG93T03.uasset
+    |           |   |       
+    |           |   +---97
+    |           |   |       HTUZ07L34JS92I3N39WPQB.uasset
+    |           |   |       
+    |           |   +---B3
+    |           |   |       2KJPAGNLJY1Y87FA06ETEF.uasset
+    |           |   |       
+    |           |   +---BW
+    |           |   |       3LH5KB11TM4Y7E9VVI1EOP.uasset
+    |           |   |       
+    |           |   +---CZ
+    |           |   |       YENCBZE97OIJ1RH106Z59N.uasset
+    |           |   |       
+    |           |   +---D5
+    |           |   |       O6OEQ4EFZXL2SAMO4GEHT4.uasset
+    |           |   |       
+    |           |   +---KO
+    |           |   |       IQXT3S9JB04AUD4I6GNVGB.uasset
+    |           |   |       
+    |           |   +---VH
+    |           |   |       07A7LI2HMSMJLK4980W7NS.uasset
+    |           |   |       
+    |           |   +---XJ
+    |           |   |       584BEH0WEYW8UNBT2LNWIY.uasset
+    |           |   |       
+    |           |   +---XS
+    |           |   |       YWC6CXFXYSPJF06JPRNEZY.uasset
+    |           |   |       
+    |           |   \---ZE
+    |           |           IMPZORWCZMXVLJWL68BWAN.uasset
+    |           |           
+    |           +---C
+    |           |   +---1P
+    |           |   |       J23R60Y5Q9FO2BS344020K.uasset
+    |           |   |       
+    |           |   +---4O
+    |           |   |       E8WCOCCWH8IJG36J4OJ5L2.uasset
+    |           |   |       
+    |           |   +---7Z
+    |           |   |       4ZSX6URJ949K6H6JTMG3O2.uasset
+    |           |   |       
+    |           |   +---ND
+    |           |   |       8UERF4FBOLBCRGG2VWCL1M.uasset
+    |           |   |       
+    |           |   +---OX
+    |           |   |       1UWKGGPMJM7N1EHA47BNKU.uasset
+    |           |   |       
+    |           |   +---QH
+    |           |   |       7LK1X6MWLB1J9B78P9Y447.uasset
+    |           |   |       
+    |           |   +---VE
+    |           |   |       47Z6F9OLHXOVPIJ6TLN9RM.uasset
+    |           |   |       
+    |           |   \---X5
+    |           |           HRUEY18ILIFQJOA9PO956P.uasset
+    |           |           
+    |           +---D
+    |           |   +---7L
+    |           |   |       9MH9K8UMNXBC3AFZ9E4JH6.uasset
+    |           |   |       
+    |           |   +---B2
+    |           |   |       H9H75KSXI2Z0II4LVHT5SF.uasset
+    |           |   |       
+    |           |   +---CE
+    |           |   |       97GJOUVQMI5ZS9XXDAHCCP.uasset
+    |           |   |       
+    |           |   +---DD
+    |           |   |       1PG4P2JEP977W47LX5WHSX.uasset
+    |           |   |       
+    |           |   +---JX
+    |           |   |       HEOVJIMX9L2IVRKYYI4KHG.uasset
+    |           |   |       
+    |           |   +---KI
+    |           |   |       IIEP3X45OHEY7UHNJ2UXXX.uasset
+    |           |   |       
+    |           |   +---Q0
+    |           |   |       COYGMKLWP36FPG7HRDSJT5.uasset
+    |           |   |       
+    |           |   +---RR
+    |           |   |       N7DPLJ2T8GU2FEVURKKBNE.uasset
+    |           |   |       
+    |           |   +---UJ
+    |           |   |       D4CVY772KXIGS2TD4NHQU9.uasset
+    |           |   |       
+    |           |   +---VK
+    |           |   |       72I4N4XD0V2Y6DKG3L6F05.uasset
+    |           |   |       
+    |           |   +---X2
+    |           |   |       T5EENSIA5J0N7O2JWGU4U2.uasset
+    |           |   |       
+    |           |   \---ZA
+    |           |           8MKRFGFOAAM9Q5OES593E7.uasset
+    |           |           
+    |           +---E
+    |           |   +---3D
+    |           |   |       YCJGPS8BEZ6G3ME30RJKQD.uasset
+    |           |   |       
+    |           |   +---4W
+    |           |   |       ZTT0QCC54MTW6OUVCX34OA.uasset
+    |           |   |       
+    |           |   +---62
+    |           |   |       62KKAC9WNRKC579OFLVD4B.uasset
+    |           |   |       
+    |           |   +---71
+    |           |   |       S1JD4UL4CN5BTQLPBZ3HIG.uasset
+    |           |   |       
+    |           |   +---AJ
+    |           |   |       JMEVEC0VIQKE8HCYBOH211.uasset
+    |           |   |       
+    |           |   +---OK
+    |           |   |       BRAJHCBDJMN5YJEZJF3WAS.uasset
+    |           |   |       
+    |           |   +---SF
+    |           |   |       633OZOO0B4YH9K9SF0GFWG.uasset
+    |           |   |       
+    |           |   \---Y8
+    |           |           MNRNGL1EOVNB863EVD7KL9.uasset
+    |           |           
+    |           \---F
+    |               \---1C
+    |                       OGBTIXSWHSNV65QDSQI584.uasset
+    |                       
+    \---__ExternalObjects__
+        \---levels
+            \---MainMenu_PiattaformaPillar
+                +---2
+                |   \---YZ
+                |           PUOX0RGTIBLMKAIKATOSEY.uasset
+                |           
+                +---7
+                |   \---ZI
+                |           SJJ55Q9CEIZJTJ1K4B90NY.uasset
+                |           
+                \---A
+                    \---0O
+                            DCFCI4NPUU4QWG07FJ8724.uasset
+                            
